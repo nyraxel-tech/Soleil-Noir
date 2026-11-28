@@ -1,10 +1,26 @@
 {
   "animes": [
     {
+      "titre": "Dreamland",
+      "titreJp": "",
+      "ep": 7,
+      "ago": "4h",
+      "img": "295vq",
+      "ahId": "usmn1"
+    },
+    {
+      "titre": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "titreJp": "Kashita Maryoku wa &quot;Revolving Barai&quot; de Kyousei Choushuu",
+      "ep": 9,
+      "ago": "5h",
+      "img": "rg75s",
+      "ahId": "vm4bk"
+    },
+    {
       "titre": "Ranma 1/2 Season 3",
       "titreJp": "",
       "ep": 9,
-      "ago": "?",
+      "ago": "5h",
       "img": "mzg0v",
       "ahId": "y5vk1"
     },
@@ -12,7 +28,7 @@
       "titre": "Horror Collector",
       "titreJp": "Kyoufu Collector",
       "ep": 8,
-      "ago": "?",
+      "ago": "5h",
       "img": "od2aa",
       "ahId": "zt75v"
     },
@@ -20,7 +36,7 @@
       "titre": "Magical Explorer",
       "titreJp": "",
       "ep": 10,
-      "ago": "1h",
+      "ago": "6h",
       "img": "x1xv9",
       "ahId": "gve9a"
     },
@@ -28,7 +44,7 @@
       "titre": "Vertex Force",
       "titreJp": "",
       "ep": 9,
-      "ago": "1h",
+      "ago": "7h",
       "img": "jvyhy",
       "ahId": "og3o4"
     },
@@ -36,7 +52,7 @@
       "titre": "Black Clover",
       "titreJp": "",
       "ep": 179,
-      "ago": "2h",
+      "ago": "7h",
       "img": "mg1oq",
       "ahId": "l1cen"
     },
@@ -44,7 +60,7 @@
       "titre": "The Seven Knights of the Marronnier Kingdom",
       "titreJp": "Marronnier Oukoku no Shichinin no Kishi",
       "ep": 9,
-      "ago": "2h",
+      "ago": "7h",
       "img": "cf05c",
       "ahId": "lcc9t"
     },
@@ -52,7 +68,7 @@
       "titre": "#I'm Looking For a Zombie",
       "titreJp": "#Zombie Sagashitemasu",
       "ep": 8,
-      "ago": "2h",
+      "ago": "8h",
       "img": "j5hvj",
       "ahId": "lfdvl"
     },
@@ -60,7 +76,7 @@
       "titre": "Black Clover 2nd Season",
       "titreJp": "",
       "ep": 9,
-      "ago": "2h",
+      "ago": "8h",
       "img": "82gob",
       "ahId": "0pqfl"
     },
@@ -68,7 +84,7 @@
       "titre": "A Wild Last Boss Appeared! 2",
       "titreJp": "Yasei no Last Boss ga Arawareta! 2",
       "ep": 10,
-      "ago": "4h",
+      "ago": "9h",
       "img": "6vzxm",
       "ahId": "39l08"
     },
@@ -76,7 +92,7 @@
       "titre": "A Tale of the Secret Saint",
       "titreJp": "Tenseishita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
       "ep": 10,
-      "ago": "4h",
+      "ago": "10h",
       "img": "ffres",
       "ahId": "tbd2z"
     },
@@ -84,7 +100,7 @@
       "titre": "Romelia War Chronicle",
       "titreJp": "Romelia Senki: Hakushaku Reijou, Maou wo Taoshita Ato mo Jinrui Yabasou dakara Guntai Soshikisuru",
       "ep": 9,
-      "ago": "4h",
+      "ago": "10h",
       "img": "ucpu2",
       "ahId": "5u4aa"
     },
@@ -92,7 +108,7 @@
       "titre": "Pokemon Horizons: The Series",
       "titreJp": "Pocket Monsters (2023)",
       "ep": 159,
-      "ago": "8h",
+      "ago": "13h",
       "img": "9fsft",
       "ahId": "9v661"
     },
@@ -100,7 +116,7 @@
       "titre": "The Vermilion Mask",
       "titreJp": "Shuiro no Kamen",
       "ep": 8,
-      "ago": "8h",
+      "ago": "13h",
       "img": "mmdhs",
       "ahId": "j1ywu"
     },
@@ -108,7 +124,7 @@
       "titre": "Ghost Meets Gal!",
       "titreJp": "",
       "ep": 10,
-      "ago": "8h",
+      "ago": "13h",
       "img": "3jxai",
       "ahId": "k921x"
     },
@@ -116,7 +132,7 @@
       "titre": "Sgt. Frog (2026)",
       "titreJp": "Keroro Gunsou☆ (2026)",
       "ep": 9,
-      "ago": "16h",
+      "ago": "22h",
       "img": "la1qi",
       "ahId": "kk3xm"
     },
@@ -124,7 +140,7 @@
       "titre": "The Iceblade Sorcerer Shall Rule the World II",
       "titreJp": "Hyouken no Majutsushi ga Sekai wo Suberu II: Sekai Saikyou no Majutsushi de Aru Shounen wa, Majutsu Gakuin ni Nyuugakusuru",
       "ep": 9,
-      "ago": "22h",
+      "ago": "1d",
       "img": "zyq79",
       "ahId": "pnz3r"
     },
@@ -316,7 +332,7 @@
       "titre": "Dark Machine: The Animation",
       "titreJp": "",
       "ep": 7,
-      "ago": "3d",
+      "ago": "4d",
       "img": "omysj",
       "ahId": "ds7ri"
     },
@@ -396,7 +412,7 @@
       "titre": "Magical Girl Raising Project: Restart",
       "titreJp": "Mahou Shoujo Ikusei Keikaku: Restart",
       "ep": 8,
-      "ago": "4d",
+      "ago": "5d",
       "img": "nb877",
       "ahId": "nj39s"
     },
@@ -551,25 +567,9 @@
       "ago": "6d",
       "img": "du10m",
       "ahId": "e0es6"
-    },
-    {
-      "titre": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
-      "titreJp": "Kashita Maryoku wa &quot;Revolving Barai&quot; de Kyousei Choushuu",
-      "ep": 8,
-      "ago": "6d",
-      "img": "rg75s",
-      "ahId": "vm4bk"
-    },
-    {
-      "titre": "Dreamland",
-      "titreJp": "",
-      "ep": 6,
-      "ago": "6d",
-      "img": "295vq",
-      "ahId": "usmn1"
     }
   ],
-  "updatedAt": "2026-11-28T17:55:26.399Z",
+  "updatedAt": "2026-11-28T23:20:18.809Z",
   "source": "github-actions",
   "count": 71
 }
