@@ -1,10 +1,90 @@
 {
   "animes": [
     {
+      "titre": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+      "titreJp": "Yowaki MAX Reijou nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+      "ep": 9,
+      "ago": "?",
+      "img": "q2sw8",
+      "ahId": "c2c8d"
+    },
+    {
+      "titre": "Overgeared",
+      "titreJp": "Tempal: Item no Chikara",
+      "ep": 10,
+      "ago": "?",
+      "img": "reduh",
+      "ahId": "khonj"
+    },
+    {
+      "titre": "Full Clearing Another World under a Goddess with Zero Believers",
+      "titreJp": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "ep": 8,
+      "ago": "?",
+      "img": "qst8x",
+      "ahId": "klx41"
+    },
+    {
+      "titre": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "titreJp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta no de, Ikkodate Mezashite Youhei Toshite Jiyuu ni Ikitai",
+      "ep": 9,
+      "ago": "?",
+      "img": "s96ye",
+      "ahId": "d6wf8"
+    },
+    {
+      "titre": "Uncle's Obsession with Cute Things",
+      "titreJp": "Oji-san wa Kawaii Mono ga Osuki.",
+      "ep": 9,
+      "ago": "?",
+      "img": "gv3m0",
+      "ahId": "shbkv"
+    },
+    {
+      "titre": "Umayuru: Full Gate!",
+      "titreJp": "&quot;Umayuru&quot; is a short anime series featuring pint-sized Uma Musume! This time, it’s a &quot;Full-Gate&quot; three-minute race where *all* the Uma Musume take to the track! A super-sized, laid-back gathering with everyone!",
+      "ep": 10,
+      "ago": "2h",
+      "img": "cahob",
+      "ahId": "7p4ok"
+    },
+    {
+      "titre": "Blue Box Season 2",
+      "titreJp": "Ao no Hako Season 2",
+      "ep": 8,
+      "ago": "4h",
+      "img": "d49hw",
+      "ahId": "9f807"
+    },
+    {
+      "titre": "Mission: Yozakura Family Season 2 - Part II",
+      "titreJp": "Yozakura-san Chi no Daisakusen Season 2 - Part II",
+      "ep": 8,
+      "ago": "4h",
+      "img": "du10m",
+      "ahId": "e0es6"
+    },
+    {
+      "titre": "Aoashi Season 2",
+      "titreJp": "",
+      "ep": 9,
+      "ago": "5h",
+      "img": "ph45t",
+      "ahId": "zgjwm"
+    },
+    {
+      "titre": "Ace of the Diamond: Act II 2nd Season - Part II",
+      "titreJp": "Diamond no Ace: Act II 2nd Season - Part II,",
+      "ep": 8,
+      "ago": "5h",
+      "img": "8c9hh",
+      "ahId": "6zcxf"
+    },
+    {
       "titre": "Dreamland",
       "titreJp": "",
       "ep": 7,
-      "ago": "10h",
+      "ago": "20h",
       "img": "295vq",
       "ahId": "usmn1"
     },
@@ -12,7 +92,7 @@
       "titre": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
       "titreJp": "Kashita Maryoku wa &quot;Revolving Barai&quot; de Kyousei Choushuu",
       "ep": 9,
-      "ago": "11h",
+      "ago": "20h",
       "img": "rg75s",
       "ahId": "vm4bk"
     },
@@ -20,7 +100,7 @@
       "titre": "Ranma 1/2 Season 3",
       "titreJp": "",
       "ep": 9,
-      "ago": "11h",
+      "ago": "21h",
       "img": "mzg0v",
       "ahId": "y5vk1"
     },
@@ -28,7 +108,7 @@
       "titre": "Horror Collector",
       "titreJp": "Kyoufu Collector",
       "ep": 8,
-      "ago": "12h",
+      "ago": "21h",
       "img": "od2aa",
       "ahId": "zt75v"
     },
@@ -36,7 +116,7 @@
       "titre": "Magical Explorer",
       "titreJp": "",
       "ep": 10,
-      "ago": "12h",
+      "ago": "22h",
       "img": "x1xv9",
       "ahId": "gve9a"
     },
@@ -44,7 +124,7 @@
       "titre": "Vertex Force",
       "titreJp": "",
       "ep": 9,
-      "ago": "13h",
+      "ago": "22h",
       "img": "jvyhy",
       "ahId": "og3o4"
     },
@@ -52,7 +132,7 @@
       "titre": "Black Clover",
       "titreJp": "",
       "ep": 179,
-      "ago": "13h",
+      "ago": "23h",
       "img": "mg1oq",
       "ahId": "l1cen"
     },
@@ -60,7 +140,7 @@
       "titre": "The Seven Knights of the Marronnier Kingdom",
       "titreJp": "Marronnier Oukoku no Shichinin no Kishi",
       "ep": 9,
-      "ago": "14h",
+      "ago": "23h",
       "img": "cf05c",
       "ahId": "lcc9t"
     },
@@ -68,7 +148,7 @@
       "titre": "#I'm Looking For a Zombie",
       "titreJp": "#Zombie Sagashitemasu",
       "ep": 8,
-      "ago": "14h",
+      "ago": "23h",
       "img": "j5hvj",
       "ahId": "lfdvl"
     },
@@ -76,7 +156,7 @@
       "titre": "Black Clover 2nd Season",
       "titreJp": "",
       "ep": 9,
-      "ago": "14h",
+      "ago": "23h",
       "img": "82gob",
       "ahId": "0pqfl"
     },
@@ -84,7 +164,7 @@
       "titre": "A Wild Last Boss Appeared! 2",
       "titreJp": "Yasei no Last Boss ga Arawareta! 2",
       "ep": 10,
-      "ago": "15h",
+      "ago": "1d",
       "img": "6vzxm",
       "ahId": "39l08"
     },
@@ -92,7 +172,7 @@
       "titre": "A Tale of the Secret Saint",
       "titreJp": "Tenseishita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
       "ep": 10,
-      "ago": "16h",
+      "ago": "1d",
       "img": "ffres",
       "ahId": "tbd2z"
     },
@@ -100,7 +180,7 @@
       "titre": "Romelia War Chronicle",
       "titreJp": "Romelia Senki: Hakushaku Reijou, Maou wo Taoshita Ato mo Jinrui Yabasou dakara Guntai Soshikisuru",
       "ep": 9,
-      "ago": "16h",
+      "ago": "1d",
       "img": "ucpu2",
       "ahId": "5u4aa"
     },
@@ -108,7 +188,7 @@
       "titre": "Pokemon Horizons: The Series",
       "titreJp": "Pocket Monsters (2023)",
       "ep": 159,
-      "ago": "19h",
+      "ago": "1d",
       "img": "9fsft",
       "ahId": "9v661"
     },
@@ -116,7 +196,7 @@
       "titre": "The Vermilion Mask",
       "titreJp": "Shuiro no Kamen",
       "ep": 8,
-      "ago": "19h",
+      "ago": "1d",
       "img": "mmdhs",
       "ahId": "j1ywu"
     },
@@ -124,7 +204,7 @@
       "titre": "Ghost Meets Gal!",
       "titreJp": "",
       "ep": 10,
-      "ago": "20h",
+      "ago": "1d",
       "img": "3jxai",
       "ahId": "k921x"
     },
@@ -204,7 +284,7 @@
       "titre": "Demons' Crest",
       "titreJp": "",
       "ep": 5,
-      "ago": "1d",
+      "ago": "2d",
       "img": "74mxx",
       "ahId": "949d8"
     },
@@ -212,7 +292,7 @@
       "titre": "JoJo's Bizarre Adventure: Steel Ball Run",
       "titreJp": "Jojo no Kimyou na Bouken: Steel Ball Run",
       "ep": 11,
-      "ago": "1d",
+      "ago": "2d",
       "img": "ftqmf",
       "ahId": "u6jkm"
     },
@@ -244,7 +324,7 @@
       "titre": "Fool Night",
       "titreJp": "",
       "ep": 12,
-      "ago": "2d",
+      "ago": "3d",
       "img": "nlfom",
       "ahId": "9wid6"
     },
@@ -252,7 +332,7 @@
       "titre": "FX Fighter Kurumi-chan",
       "titreJp": "FX Senshi Kurumi-chan",
       "ep": 9,
-      "ago": "2d",
+      "ago": "3d",
       "img": "pra1c",
       "ahId": "3vz59"
     },
@@ -300,7 +380,7 @@
       "titre": "Paws & Palaces",
       "titreJp": "Zi Jin: Yu Miao Fang, Forbidden City: Impurrial  Cat Room",
       "ep": 11,
-      "ago": "3d",
+      "ago": "4d",
       "img": "xjf8h",
       "ahId": "rlpm0"
     },
@@ -308,7 +388,7 @@
       "titre": "The Detective Is Already Dead. Season 2",
       "titreJp": "Tanmoshi, Tantei wa mou, Shindeiru. Season 2",
       "ep": 8,
-      "ago": "3d",
+      "ago": "4d",
       "img": "wve78",
       "ahId": "9j16y"
     },
@@ -316,7 +396,7 @@
       "titre": "The World’s Strongest Witch",
       "titreJp": "Sekai Saikyou no Majo, Hajimemashita: Watashi dake &quot;Kouryaku Site&quot; wo Mireru Sekai de Jiyuu ni Ikimasu",
       "ep": 8,
-      "ago": "3d",
+      "ago": "4d",
       "img": "5ulec",
       "ahId": "b8gl1"
     },
@@ -324,7 +404,7 @@
       "titre": "Sasaki and Peeps Season 2",
       "titreJp": "Sasaki to Pi-chan Season 2",
       "ep": 8,
-      "ago": "3d",
+      "ago": "4d",
       "img": "a1k9a",
       "ahId": "ick60"
     },
@@ -380,7 +460,7 @@
       "titre": "Super Psychic Policeman Chojo",
       "titreJp": "Choujun! Choujou-senpai",
       "ep": 8,
-      "ago": "4d",
+      "ago": "5d",
       "img": "h139a",
       "ahId": "zgr43"
     },
@@ -388,7 +468,7 @@
       "titre": "Battle Spirits [Re] Zekkai no Ku",
       "titreJp": "",
       "ep": 8,
-      "ago": "4d",
+      "ago": "5d",
       "img": "j18dk",
       "ahId": "1q18l"
     },
@@ -396,7 +476,7 @@
       "titre": "The Cold Sato-san is Only Sweet to Me",
       "titreJp": "Shio Taiou no Sato-san ga Ore ni dake Amai",
       "ep": 8,
-      "ago": "4d",
+      "ago": "5d",
       "img": "bxwjz",
       "ahId": "inver"
     },
@@ -404,7 +484,7 @@
       "titre": "Nia Liston: The Merciless Maiden",
       "titreJp": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
       "ep": 8,
-      "ago": "4d",
+      "ago": "5d",
       "img": "bp9jr",
       "ahId": "5um3o"
     },
@@ -420,7 +500,7 @@
       "titre": "So What's Wrong with Getting Reborn as a Goblin?",
       "titreJp": "Tensei Goblin Dakedo Shitsumon Aru?",
       "ep": 8,
-      "ago": "5d",
+      "ago": "6d",
       "img": "tj4k5",
       "ahId": "b61c3"
     },
@@ -428,17 +508,9 @@
       "titre": "Hi, I'm a Witch, and My Crush Wants Me to Make a Love Potion",
       "titreJp": "Doumo, Suki na Hito ni Horegusuri wo Iraisareta Majo desu.",
       "ep": 8,
-      "ago": "5d",
+      "ago": "6d",
       "img": "s3978",
       "ahId": "wdmtv"
-    },
-    {
-      "titre": "Umayuru: Full Gate!",
-      "titreJp": "&quot;Umayuru&quot; is a short anime series featuring pint-sized Uma Musume! This time, it’s a &quot;Full-Gate&quot; three-minute race where *all* the Uma Musume take to the track! A super-sized, laid-back gathering with everyone!",
-      "ep": 9,
-      "ago": "5d",
-      "img": "cahob",
-      "ahId": "7p4ok"
     },
     {
       "titre": "I'm Dating a Dark Summoner",
@@ -495,81 +567,9 @@
       "ago": "6d",
       "img": "3pmr7",
       "ahId": "tx0yl"
-    },
-    {
-      "titre": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
-      "titreJp": "Yowaki MAX Reijou nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
-      "ep": 8,
-      "ago": "6d",
-      "img": "q2sw8",
-      "ahId": "c2c8d"
-    },
-    {
-      "titre": "Overgeared",
-      "titreJp": "Tempal: Item no Chikara",
-      "ep": 9,
-      "ago": "6d",
-      "img": "reduh",
-      "ahId": "khonj"
-    },
-    {
-      "titre": "Full Clearing Another World under a Goddess with Zero Believers",
-      "titreJp": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "ep": 7,
-      "ago": "6d",
-      "img": "qst8x",
-      "ahId": "klx41"
-    },
-    {
-      "titre": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "titreJp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta no de, Ikkodate Mezashite Youhei Toshite Jiyuu ni Ikitai",
-      "ep": 8,
-      "ago": "6d",
-      "img": "s96ye",
-      "ahId": "d6wf8"
-    },
-    {
-      "titre": "Uncle's Obsession with Cute Things",
-      "titreJp": "Oji-san wa Kawaii Mono ga Osuki.",
-      "ep": 8,
-      "ago": "6d",
-      "img": "gv3m0",
-      "ahId": "shbkv"
-    },
-    {
-      "titre": "Blue Box Season 2",
-      "titreJp": "Ao no Hako Season 2",
-      "ep": 7,
-      "ago": "6d",
-      "img": "d49hw",
-      "ahId": "9f807"
-    },
-    {
-      "titre": "Aoashi Season 2",
-      "titreJp": "",
-      "ep": 8,
-      "ago": "6d",
-      "img": "ph45t",
-      "ahId": "zgjwm"
-    },
-    {
-      "titre": "Ace of the Diamond: Act II 2nd Season - Part II",
-      "titreJp": "Diamond no Ace: Act II 2nd Season - Part II,",
-      "ep": 7,
-      "ago": "6d",
-      "img": "8c9hh",
-      "ahId": "6zcxf"
-    },
-    {
-      "titre": "Mission: Yozakura Family Season 2 - Part II",
-      "titreJp": "Yozakura-san Chi no Daisakusen Season 2 - Part II",
-      "ep": 7,
-      "ago": "6d",
-      "img": "du10m",
-      "ahId": "e0es6"
     }
   ],
-  "updatedAt": "2026-11-29T05:27:57.047Z",
+  "updatedAt": "2026-11-29T14:59:21.397Z",
   "source": "github-actions",
   "count": 71
 }
