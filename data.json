@@ -1,10 +1,18 @@
 {
   "animes": [
     {
+      "titre": "Sgt. Frog (2026)",
+      "titreJp": "Keroro Gunsou☆ (2026)",
+      "ep": 10,
+      "ago": "2h",
+      "img": "la1qi",
+      "ahId": "kk3xm"
+    },
+    {
       "titre": "Tokyo Revengers: Battle of Three Deities",
       "titreJp": "Tokyo Revengers: Santen Sensou-hen",
       "ep": 10,
-      "ago": "4h",
+      "ago": "10h",
       "img": "puty1",
       "ahId": "kybuw"
     },
@@ -12,7 +20,7 @@
       "titre": "Sorry About My Little Brothers",
       "titreJp": "Uchi no Otouto-domo ga Sumimasen",
       "ep": 22,
-      "ago": "4h",
+      "ago": "10h",
       "img": "9jn5c",
       "ahId": "ldpso"
     },
@@ -20,7 +28,7 @@
       "titre": "Firefly Wedding",
       "titreJp": "Hotaru no Yomeiri",
       "ep": 9,
-      "ago": "5h",
+      "ago": "11h",
       "img": "3gndp",
       "ahId": "bhbnn"
     },
@@ -28,7 +36,7 @@
       "titre": "Tougen Anki: Nikko Kegon Falls Arc",
       "titreJp": "Tougen Anki: Nikko Kegon no Taki-hen",
       "ep": 10,
-      "ago": "5h",
+      "ago": "11h",
       "img": "5mopt",
       "ahId": "w5qns"
     },
@@ -36,7 +44,7 @@
       "titre": "A Certain Dark Side's Item",
       "titreJp": "Toaru Anbu no ITEM",
       "ep": 9,
-      "ago": "5h",
+      "ago": "11h",
       "img": "rc25t",
       "ahId": "21bae"
     },
@@ -44,7 +52,7 @@
       "titre": "The Apothecary Diaries 3rd Season",
       "titreJp": "Kusuriya no Hitorigoto 3rd Season",
       "ep": 10,
-      "ago": "6h",
+      "ago": "12h",
       "img": "tv772",
       "ahId": "igk5o"
     },
@@ -52,7 +60,7 @@
       "titre": "Demons' Crest",
       "titreJp": "",
       "ep": 6,
-      "ago": "6h",
+      "ago": "12h",
       "img": "74mxx",
       "ahId": "949d8"
     },
@@ -60,7 +68,7 @@
       "titre": "JoJo's Bizarre Adventure: Steel Ball Run",
       "titreJp": "Jojo no Kimyou na Bouken: Steel Ball Run",
       "ep": 12,
-      "ago": "10h",
+      "ago": "16h",
       "img": "ftqmf",
       "ahId": "u6jkm"
     },
@@ -68,7 +76,7 @@
       "titre": "Welsh & Shedar",
       "titreJp": "Aoki Denshou Welsh &amp; Shedar",
       "ep": 6,
-      "ago": "15h",
+      "ago": "21h",
       "img": "zf9ws",
       "ahId": "azod8"
     },
@@ -268,7 +276,7 @@
       "titre": "Magical Girl Raising Project: Restart",
       "titreJp": "Mahou Shoujo Ikusei Keikaku: Restart",
       "ep": 9,
-      "ago": "3d",
+      "ago": "4d",
       "img": "nb877",
       "ahId": "nj39s"
     },
@@ -559,17 +567,9 @@
       "ago": "6d",
       "img": "3jxai",
       "ahId": "k921x"
-    },
-    {
-      "titre": "Sgt. Frog (2026)",
-      "titreJp": "Keroro Gunsou☆ (2026)",
-      "ep": 9,
-      "ago": "6d",
-      "img": "la1qi",
-      "ahId": "kk3xm"
     }
   ],
-  "updatedAt": "2026-12-04T21:20:39.228Z",
+  "updatedAt": "2026-12-05T03:18:31.460Z",
   "source": "github-actions",
   "count": 71
 }
