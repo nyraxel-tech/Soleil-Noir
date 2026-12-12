@@ -1,10 +1,98 @@
 {
   "animes": [
     {
+      "titre": "Vertex Force",
+      "titreJp": "",
+      "ep": 11,
+      "ago": "?",
+      "img": "jvyhy",
+      "ahId": "og3o4"
+    },
+    {
+      "titre": "Black Clover 2nd Season",
+      "titreJp": "",
+      "ep": 11,
+      "ago": "1h",
+      "img": "82gob",
+      "ahId": "0pqfl"
+    },
+    {
+      "titre": "#I'm Looking For a Zombie",
+      "titreJp": "#Zombie Sagashitemasu",
+      "ep": 10,
+      "ago": "1h",
+      "img": "j5hvj",
+      "ahId": "lfdvl"
+    },
+    {
+      "titre": "A Wild Last Boss Appeared! 2",
+      "titreJp": "Yasei no Last Boss ga Arawareta! 2",
+      "ep": 12,
+      "ago": "2h",
+      "img": "6vzxm",
+      "ahId": "39l08"
+    },
+    {
+      "titre": "Romelia War Chronicle",
+      "titreJp": "Romelia Senki: Hakushaku Reijou, Maou wo Taoshita Ato mo Jinrui Yabasou dakara Guntai Soshikisuru",
+      "ep": 11,
+      "ago": "3h",
+      "img": "ucpu2",
+      "ahId": "5u4aa"
+    },
+    {
+      "titre": "A Tale of the Secret Saint",
+      "titreJp": "Tenseishita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+      "ep": 12,
+      "ago": "3h",
+      "img": "ffres",
+      "ahId": "tbd2z"
+    },
+    {
+      "titre": "Detective Conan",
+      "titreJp": "Case Closed, Meitantei Conan",
+      "ep": 1223,
+      "ago": "3h",
+      "img": "lx86z",
+      "ahId": "y9prb"
+    },
+    {
+      "titre": "Pokemon Horizons: The Series",
+      "titreJp": "Pocket Monsters (2023)",
+      "ep": 161,
+      "ago": "6h",
+      "img": "9fsft",
+      "ahId": "9v661"
+    },
+    {
+      "titre": "Ghost Meets Gal!",
+      "titreJp": "",
+      "ep": 11,
+      "ago": "6h",
+      "img": "3jxai",
+      "ahId": "k921x"
+    },
+    {
+      "titre": "The Vermilion Mask",
+      "titreJp": "Shuiro no Kamen",
+      "ep": 10,
+      "ago": "6h",
+      "img": "mmdhs",
+      "ahId": "j1ywu"
+    },
+    {
+      "titre": "Sgt. Frog (2026)",
+      "titreJp": "Keroro Gunsou☆ (2026)",
+      "ep": 11,
+      "ago": "15h",
+      "img": "la1qi",
+      "ahId": "kk3xm"
+    },
+    {
       "titre": "Tokyo Revengers: Battle of Three Deities",
       "titreJp": "Tokyo Revengers: Santen Sensou-hen",
       "ep": 11,
-      "ago": "7h",
+      "ago": "23h",
       "img": "puty1",
       "ahId": "kybuw"
     },
@@ -12,7 +100,7 @@
       "titre": "Sorry About My Little Brothers",
       "titreJp": "Uchi no Otouto-domo ga Sumimasen",
       "ep": 23,
-      "ago": "8h",
+      "ago": "23h",
       "img": "9jn5c",
       "ahId": "ldpso"
     },
@@ -20,7 +108,7 @@
       "titre": "Tougen Anki: Nikko Kegon Falls Arc",
       "titreJp": "Tougen Anki: Nikko Kegon no Taki-hen",
       "ep": 11,
-      "ago": "8h",
+      "ago": "1d",
       "img": "5mopt",
       "ahId": "w5qns"
     },
@@ -28,7 +116,7 @@
       "titre": "Firefly Wedding",
       "titreJp": "Hotaru no Yomeiri",
       "ep": 10,
-      "ago": "8h",
+      "ago": "1d",
       "img": "3gndp",
       "ahId": "bhbnn"
     },
@@ -36,7 +124,7 @@
       "titre": "The Apothecary Diaries 3rd Season",
       "titreJp": "Kusuriya no Hitorigoto 3rd Season",
       "ep": 11,
-      "ago": "9h",
+      "ago": "1d",
       "img": "tv772",
       "ahId": "igk5o"
     },
@@ -44,7 +132,7 @@
       "titre": "Welsh & Shedar",
       "titreJp": "Aoki Denshou Welsh &amp; Shedar",
       "ep": 7,
-      "ago": "10h",
+      "ago": "1d",
       "img": "zf9ws",
       "ahId": "azod8"
     },
@@ -52,7 +140,7 @@
       "titre": "Demons' Crest",
       "titreJp": "",
       "ep": 7,
-      "ago": "12h",
+      "ago": "1d",
       "img": "74mxx",
       "ahId": "949d8"
     },
@@ -76,7 +164,7 @@
       "titre": "TETSURYO! Meet with Tetsudou Musume",
       "titreJp": "Tetsuryou! Meet with Tetsudou Musume",
       "ep": 10,
-      "ago": "1d",
+      "ago": "2d",
       "img": "o1rup",
       "ahId": "n7bzz"
     },
@@ -84,7 +172,7 @@
       "titre": "The Exiled Heavy Knight Knows How to Game the System",
       "titreJp": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
       "ep": 24,
-      "ago": "1d",
+      "ago": "2d",
       "img": "3ks09",
       "ahId": "6uopw"
     },
@@ -92,7 +180,7 @@
       "titre": "FX Fighter Kurumi-chan",
       "titreJp": "FX Senshi Kurumi-chan",
       "ep": 11,
-      "ago": "1d",
+      "ago": "2d",
       "img": "pra1c",
       "ahId": "3vz59"
     },
@@ -116,7 +204,7 @@
       "titre": "The Prince of Tennis II U-17 WORLD CUP Final Member Selection Match",
       "titreJp": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
       "ep": 11,
-      "ago": "2d",
+      "ago": "3d",
       "img": "9d6qa",
       "ahId": "12iu3"
     },
@@ -124,7 +212,7 @@
       "titre": "Reincarnated as a Sword 2nd Season",
       "titreJp": "Tensei Shitara Ken deshita 2nd Season",
       "ep": 11,
-      "ago": "2d",
+      "ago": "3d",
       "img": "x4uyc",
       "ahId": "x0r48"
     },
@@ -132,7 +220,7 @@
       "titre": "Magic Knight Rayearth (2026)",
       "titreJp": "Mahou Kishi Rayearth (2026)",
       "ep": 10,
-      "ago": "2d",
+      "ago": "3d",
       "img": "8lnlp",
       "ahId": "tbwu1"
     },
@@ -140,7 +228,7 @@
       "titre": "Paws & Palaces",
       "titreJp": "Zi Jin: Yu Miao Fang, Forbidden City: Impurrial  Cat Room",
       "ep": 13,
-      "ago": "2d",
+      "ago": "3d",
       "img": "xjf8h",
       "ahId": "rlpm0"
     },
@@ -148,7 +236,7 @@
       "titre": "The Detective Is Already Dead. Season 2",
       "titreJp": "Tanmoshi, Tantei wa mou, Shindeiru. Season 2",
       "ep": 10,
-      "ago": "2d",
+      "ago": "3d",
       "img": "wve78",
       "ahId": "9j16y"
     },
@@ -156,7 +244,7 @@
       "titre": "Sasaki and Peeps Season 2",
       "titreJp": "Sasaki to Pi-chan Season 2",
       "ep": 10,
-      "ago": "2d",
+      "ago": "3d",
       "img": "a1k9a",
       "ahId": "ick60"
     },
@@ -164,7 +252,7 @@
       "titre": "The World’s Strongest Witch",
       "titreJp": "Sekai Saikyou no Majo, Hajimemashita: Watashi dake &quot;Kouryaku Site&quot; wo Mireru Sekai de Jiyuu ni Ikimasu",
       "ep": 10,
-      "ago": "2d",
+      "ago": "3d",
       "img": "5ulec",
       "ahId": "b8gl1"
     },
@@ -196,7 +284,7 @@
       "titre": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "titreJp": "Tsuihousareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Oukasuru. Ore wa Buki dake ja Naku, Arayuru Mono ni \\&quot;Kyouka Point\\&quot; wo Fuyo Dekiru Shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hito-tachi Daijoubu?",
       "ep": 10,
-      "ago": "3d",
+      "ago": "4d",
       "img": "3itp2",
       "ahId": "p3rtm"
     },
@@ -204,7 +292,7 @@
       "titre": "Gensou Suikoden",
       "titreJp": "",
       "ep": 10,
-      "ago": "3d",
+      "ago": "4d",
       "img": "pyp4h",
       "ahId": "byfec"
     },
@@ -212,7 +300,7 @@
       "titre": "Super Psychic Policeman Chojo",
       "titreJp": "Choujun! Choujou-senpai",
       "ep": 10,
-      "ago": "3d",
+      "ago": "4d",
       "img": "h139a",
       "ahId": "zgr43"
     },
@@ -220,7 +308,7 @@
       "titre": "The Cold Sato-san is Only Sweet to Me",
       "titreJp": "Shio Taiou no Sato-san ga Ore ni dake Amai",
       "ep": 10,
-      "ago": "3d",
+      "ago": "4d",
       "img": "bxwjz",
       "ahId": "inver"
     },
@@ -228,7 +316,7 @@
       "titre": "Nia Liston: The Merciless Maiden",
       "titreJp": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
       "ep": 10,
-      "ago": "3d",
+      "ago": "4d",
       "img": "bp9jr",
       "ahId": "5um3o"
     },
@@ -252,7 +340,7 @@
       "titre": "Psyren",
       "titreJp": "PSYЯEN",
       "ep": 7,
-      "ago": "4d",
+      "ago": "5d",
       "img": "w80sn",
       "ahId": "mc642"
     },
@@ -260,7 +348,7 @@
       "titre": "So What's Wrong with Getting Reborn as a Goblin?",
       "titreJp": "Tensei Goblin Dakedo Shitsumon Aru?",
       "ep": 10,
-      "ago": "4d",
+      "ago": "5d",
       "img": "tj4k5",
       "ahId": "b61c3"
     },
@@ -268,7 +356,7 @@
       "titre": "Hi, I'm a Witch, and My Crush Wants Me to Make a Love Potion",
       "titreJp": "Doumo, Suki na Hito ni Horegusuri wo Iraisareta Majo desu.",
       "ep": 10,
-      "ago": "4d",
+      "ago": "5d",
       "img": "s3978",
       "ahId": "wdmtv"
     },
@@ -308,7 +396,7 @@
       "titre": "Dragon Ball Super: Beerus",
       "titreJp": "",
       "ep": 9,
-      "ago": "5d",
+      "ago": "6d",
       "img": "ur0sz",
       "ahId": "pynn3"
     },
@@ -316,7 +404,7 @@
       "titre": "From Far Away",
       "titreJp": "Kanata Kara",
       "ep": 10,
-      "ago": "5d",
+      "ago": "6d",
       "img": "kvxvi",
       "ahId": "n05fh"
     },
@@ -324,7 +412,7 @@
       "titre": "Tank Chair",
       "titreJp": "Sensha Isu",
       "ep": 10,
-      "ago": "5d",
+      "ago": "6d",
       "img": "pva6o",
       "ahId": "oe1qg"
     },
@@ -332,7 +420,7 @@
       "titre": "As a Reincarnated Aristocrat, I’ll Use My Appraisal Skill to Rise in the World Season 3",
       "titreJp": "Tensei Kizoku, Kantei Skill de Nariagaru Season 3",
       "ep": 11,
-      "ago": "5d",
+      "ago": "6d",
       "img": "3pmr7",
       "ahId": "tx0yl"
     },
@@ -340,7 +428,7 @@
       "titre": "Overgeared",
       "titreJp": "Tempal: Item no Chikara",
       "ep": 11,
-      "ago": "5d",
+      "ago": "6d",
       "img": "reduh",
       "ahId": "khonj"
     },
@@ -348,7 +436,7 @@
       "titre": "Full Clearing Another World under a Goddess with Zero Believers",
       "titreJp": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "ep": 9,
-      "ago": "5d",
+      "ago": "6d",
       "img": "qst8x",
       "ahId": "klx41"
     },
@@ -356,7 +444,7 @@
       "titre": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
       "titreJp": "Yowaki MAX Reijou nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
       "ep": 10,
-      "ago": "5d",
+      "ago": "6d",
       "img": "q2sw8",
       "ahId": "c2c8d"
     },
@@ -364,7 +452,7 @@
       "titre": "Uncle's Obsession with Cute Things",
       "titreJp": "Oji-san wa Kawaii Mono ga Osuki.",
       "ep": 10,
-      "ago": "5d",
+      "ago": "6d",
       "img": "gv3m0",
       "ahId": "shbkv"
     },
@@ -372,7 +460,7 @@
       "titre": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "titreJp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta no de, Ikkodate Mezashite Youhei Toshite Jiyuu ni Ikitai",
       "ep": 10,
-      "ago": "5d",
+      "ago": "6d",
       "img": "s96ye",
       "ahId": "d6wf8"
     },
@@ -380,7 +468,7 @@
       "titre": "Umayuru: Full Gate!",
       "titreJp": "&quot;Umayuru&quot; is a short anime series featuring pint-sized Uma Musume! This time, it’s a &quot;Full-Gate&quot; three-minute race where *all* the Uma Musume take to the track! A super-sized, laid-back gathering with everyone!",
       "ep": 11,
-      "ago": "5d",
+      "ago": "6d",
       "img": "cahob",
       "ahId": "7p4ok"
     },
@@ -388,7 +476,7 @@
       "titre": "Aoashi Season 2",
       "titreJp": "",
       "ep": 10,
-      "ago": "5d",
+      "ago": "6d",
       "img": "ph45t",
       "ahId": "zgjwm"
     },
@@ -396,7 +484,7 @@
       "titre": "Ace of the Diamond: Act II 2nd Season - Part II",
       "titreJp": "Diamond no Ace: Act II 2nd Season - Part II,",
       "ep": 9,
-      "ago": "5d",
+      "ago": "6d",
       "img": "8c9hh",
       "ahId": "6zcxf"
     },
@@ -404,7 +492,7 @@
       "titre": "Mission: Yozakura Family Season 2 - Part II",
       "titreJp": "Yozakura-san Chi no Daisakusen Season 2 - Part II",
       "ep": 9,
-      "ago": "5d",
+      "ago": "6d",
       "img": "du10m",
       "ahId": "e0es6"
     },
@@ -412,7 +500,7 @@
       "titre": "Blue Box Season 2",
       "titreJp": "Ao no Hako Season 2",
       "ep": 9,
-      "ago": "5d",
+      "ago": "6d",
       "img": "d49hw",
       "ahId": "9f807"
     },
@@ -465,111 +553,23 @@
       "ahId": "gve9a"
     },
     {
-      "titre": "Black Clover",
-      "titreJp": "",
-      "ep": 180,
-      "ago": "6d",
-      "img": "mg1oq",
-      "ahId": "l1cen"
-    },
-    {
-      "titre": "Black Clover 2nd Season",
-      "titreJp": "",
-      "ep": 10,
-      "ago": "6d",
-      "img": "82gob",
-      "ahId": "0pqfl"
-    },
-    {
-      "titre": "Vertex Force",
-      "titreJp": "",
-      "ep": 10,
-      "ago": "6d",
-      "img": "jvyhy",
-      "ahId": "og3o4"
-    },
-    {
       "titre": "The Seven Knights of the Marronnier Kingdom",
       "titreJp": "Marronnier Oukoku no Shichinin no Kishi",
       "ep": 10,
-      "ago": "6d",
+      "ago": "7d",
       "img": "cf05c",
       "ahId": "lcc9t"
     },
     {
-      "titre": "#I'm Looking For a Zombie",
-      "titreJp": "#Zombie Sagashitemasu",
+      "titre": "A Certain Dark Side's Item",
+      "titreJp": "Toaru Anbu no ITEM",
       "ep": 9,
-      "ago": "6d",
-      "img": "j5hvj",
-      "ahId": "lfdvl"
-    },
-    {
-      "titre": "A Wild Last Boss Appeared! 2",
-      "titreJp": "Yasei no Last Boss ga Arawareta! 2",
-      "ep": 11,
-      "ago": "6d",
-      "img": "6vzxm",
-      "ahId": "39l08"
-    },
-    {
-      "titre": "A Tale of the Secret Saint",
-      "titreJp": "Tenseishita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
-      "ep": 11,
-      "ago": "6d",
-      "img": "ffres",
-      "ahId": "tbd2z"
-    },
-    {
-      "titre": "Romelia War Chronicle",
-      "titreJp": "Romelia Senki: Hakushaku Reijou, Maou wo Taoshita Ato mo Jinrui Yabasou dakara Guntai Soshikisuru",
-      "ep": 10,
-      "ago": "6d",
-      "img": "ucpu2",
-      "ahId": "5u4aa"
-    },
-    {
-      "titre": "Detective Conan",
-      "titreJp": "Case Closed, Meitantei Conan",
-      "ep": 1222,
-      "ago": "6d",
-      "img": "lx86z",
-      "ahId": "y9prb"
-    },
-    {
-      "titre": "Ghost Meets Gal!",
-      "titreJp": "",
-      "ep": 11,
-      "ago": "6d",
-      "img": "3jxai",
-      "ahId": "k921x"
-    },
-    {
-      "titre": "Pokemon Horizons: The Series",
-      "titreJp": "Pocket Monsters (2023)",
-      "ep": 160,
-      "ago": "6d",
-      "img": "9fsft",
-      "ahId": "9v661"
-    },
-    {
-      "titre": "The Vermilion Mask",
-      "titreJp": "Shuiro no Kamen",
-      "ep": 9,
-      "ago": "6d",
-      "img": "mmdhs",
-      "ahId": "j1ywu"
-    },
-    {
-      "titre": "Sgt. Frog (2026)",
-      "titreJp": "Keroro Gunsou☆ (2026)",
-      "ep": 10,
-      "ago": "6d",
-      "img": "la1qi",
-      "ahId": "kk3xm"
+      "ago": "8d",
+      "img": "rc25t",
+      "ahId": "21bae"
     }
   ],
-  "updatedAt": "2026-12-12T01:06:46.786Z",
+  "updatedAt": "2026-12-12T16:26:50.285Z",
   "source": "github-actions",
   "count": 71
 }
