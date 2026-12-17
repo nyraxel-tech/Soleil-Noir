@@ -1,10 +1,42 @@
 {
   "animes": [
     {
+      "titre": "The Iceblade Sorcerer Shall Rule the World II",
+      "titreJp": "Hyouken no Majutsushi ga Sekai wo Suberu II: Sekai Saikyou no Majutsushi de Aru Shounen wa, Majutsu Gakuin ni Nyuugakusuru",
+      "ep": 11,
+      "ago": "3h",
+      "img": "zyq79",
+      "ahId": "pnz3r"
+    },
+    {
+      "titre": "The Ramparts of Ice Season 2",
+      "titreJp": "Koori no Jouheki Season 2, Ice Castle Wall Season 2",
+      "ep": 12,
+      "ago": "4h",
+      "img": "3r8wc",
+      "ahId": "l70lj"
+    },
+    {
+      "titre": "TETSURYO! Meet with Tetsudou Musume",
+      "titreJp": "Tetsuryou! Meet with Tetsudou Musume",
+      "ep": 11,
+      "ago": "4h",
+      "img": "o1rup",
+      "ahId": "n7bzz"
+    },
+    {
+      "titre": "The Exiled Heavy Knight Knows How to Game the System",
+      "titreJp": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+      "ep": 25,
+      "ago": "4h",
+      "img": "3ks09",
+      "ahId": "6uopw"
+    },
+    {
       "titre": "FX Fighter Kurumi-chan",
       "titreJp": "FX Senshi Kurumi-chan",
       "ep": 12,
-      "ago": "3h",
+      "ago": "8h",
       "img": "pra1c",
       "ahId": "3vz59"
     },
@@ -12,7 +44,7 @@
       "titre": "A Returner's Magic Should Be Special Season 2",
       "titreJp": "Kikansha no Mahou wa Tokubetsu desu 2nd Season, Gwihwanjaui Mabeobeun Teugbyeolhaeya Habnida 2nd Season",
       "ep": 11,
-      "ago": "22h",
+      "ago": "1d",
       "img": "d2tbz",
       "ahId": "9lgbi"
     },
@@ -20,7 +52,7 @@
       "titre": "Dandivine",
       "titreJp": "Juuou Bushin Dandivine",
       "ep": 11,
-      "ago": "23h",
+      "ago": "1d",
       "img": "4shz4",
       "ahId": "n6eej"
     },
@@ -76,7 +108,7 @@
       "titre": "Dark Machine: The Animation",
       "titreJp": "",
       "ep": 10,
-      "ago": "1d",
+      "ago": "2d",
       "img": "omysj",
       "ahId": "ds7ri"
     },
@@ -84,7 +116,7 @@
       "titre": "Red River",
       "titreJp": "Sora wa Akai Kawa no Hotori",
       "ep": 24,
-      "ago": "1d",
+      "ago": "2d",
       "img": "zh355",
       "ahId": "x48y1"
     },
@@ -92,7 +124,7 @@
       "titre": "Chitose Is in the Ramune Bottle: Part II",
       "titreJp": "Chitose-kun wa Ramune Bin no Naka: Part II",
       "ep": 10,
-      "ago": "1d",
+      "ago": "2d",
       "img": "t9yu1",
       "ahId": "heqac"
     },
@@ -100,7 +132,7 @@
       "titre": "Magical Sisters Lulutto Lilly: Part II",
       "titreJp": "Mahou no Shimai Lulutto Lilly: Part II",
       "ep": 11,
-      "ago": "1d",
+      "ago": "2d",
       "img": "ff4ox",
       "ahId": "1klqo"
     },
@@ -156,7 +188,7 @@
       "titre": "Magical Girl Raising Project: Restart",
       "titreJp": "Mahou Shoujo Ikusei Keikaku: Restart",
       "ep": 11,
-      "ago": "2d",
+      "ago": "3d",
       "img": "nb877",
       "ahId": "nj39s"
     },
@@ -188,7 +220,7 @@
       "titre": "My Girlfriend's Friend",
       "titreJp": "Kanojo no Tomodachi",
       "ep": 11,
-      "ago": "3d",
+      "ago": "4d",
       "img": "mkfn9",
       "ahId": "qbeo7"
     },
@@ -196,7 +228,7 @@
       "titre": "I'm Dating a Dark Summoner",
       "titreJp": "Dark Summoner to Dekiteiru",
       "ep": 11,
-      "ago": "3d",
+      "ago": "4d",
       "img": "9fe3j",
       "ahId": "ostyz"
     },
@@ -204,7 +236,7 @@
       "titre": "Dragon Ball Super: Beerus",
       "titreJp": "",
       "ep": 10,
-      "ago": "3d",
+      "ago": "4d",
       "img": "ur0sz",
       "ahId": "pynn3"
     },
@@ -316,7 +348,7 @@
       "titre": "Dreamland",
       "titreJp": "",
       "ep": 9,
-      "ago": "4d",
+      "ago": "5d",
       "img": "295vq",
       "ahId": "usmn1"
     },
@@ -324,7 +356,7 @@
       "titre": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
       "titreJp": "Kashita Maryoku wa &quot;Revolving Barai&quot; de Kyousei Choushuu",
       "ep": 11,
-      "ago": "4d",
+      "ago": "5d",
       "img": "rg75s",
       "ahId": "vm4bk"
     },
@@ -332,7 +364,7 @@
       "titre": "Horror Collector",
       "titreJp": "Kyoufu Collector",
       "ep": 10,
-      "ago": "4d",
+      "ago": "5d",
       "img": "od2aa",
       "ahId": "zt75v"
     },
@@ -340,7 +372,7 @@
       "titre": "Ranma 1/2 Season 3",
       "titreJp": "",
       "ep": 11,
-      "ago": "4d",
+      "ago": "5d",
       "img": "mzg0v",
       "ahId": "y5vk1"
     },
@@ -348,7 +380,7 @@
       "titre": "Even the Student Council Has Its Holes!",
       "titreJp": "Seitokai ni mo Ana wa Aru!",
       "ep": 10,
-      "ago": "4d",
+      "ago": "5d",
       "img": "srr3a",
       "ahId": "9sero"
     },
@@ -356,7 +388,7 @@
       "titre": "Magical Explorer",
       "titreJp": "",
       "ep": 12,
-      "ago": "4d",
+      "ago": "5d",
       "img": "x1xv9",
       "ahId": "gve9a"
     },
@@ -452,7 +484,7 @@
       "titre": "Tokyo Revengers: Battle of Three Deities",
       "titreJp": "Tokyo Revengers: Santen Sensou-hen",
       "ep": 11,
-      "ago": "5d",
+      "ago": "6d",
       "img": "puty1",
       "ahId": "kybuw"
     },
@@ -460,7 +492,7 @@
       "titre": "Sorry About My Little Brothers",
       "titreJp": "Uchi no Otouto-domo ga Sumimasen",
       "ep": 23,
-      "ago": "5d",
+      "ago": "6d",
       "img": "9jn5c",
       "ahId": "ldpso"
     },
@@ -468,7 +500,7 @@
       "titre": "Tougen Anki: Nikko Kegon Falls Arc",
       "titreJp": "Tougen Anki: Nikko Kegon no Taki-hen",
       "ep": 11,
-      "ago": "5d",
+      "ago": "6d",
       "img": "5mopt",
       "ahId": "w5qns"
     },
@@ -505,38 +537,6 @@
       "ahId": "949d8"
     },
     {
-      "titre": "The Iceblade Sorcerer Shall Rule the World II",
-      "titreJp": "Hyouken no Majutsushi ga Sekai wo Suberu II: Sekai Saikyou no Majutsushi de Aru Shounen wa, Majutsu Gakuin ni Nyuugakusuru",
-      "ep": 10,
-      "ago": "6d",
-      "img": "zyq79",
-      "ahId": "pnz3r"
-    },
-    {
-      "titre": "The Ramparts of Ice Season 2",
-      "titreJp": "Koori no Jouheki Season 2, Ice Castle Wall Season 2",
-      "ep": 11,
-      "ago": "6d",
-      "img": "3r8wc",
-      "ahId": "l70lj"
-    },
-    {
-      "titre": "TETSURYO! Meet with Tetsudou Musume",
-      "titreJp": "Tetsuryou! Meet with Tetsudou Musume",
-      "ep": 10,
-      "ago": "6d",
-      "img": "o1rup",
-      "ahId": "n7bzz"
-    },
-    {
-      "titre": "The Exiled Heavy Knight Knows How to Game the System",
-      "titreJp": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
-      "ep": 24,
-      "ago": "7d",
-      "img": "3ks09",
-      "ahId": "6uopw"
-    },
-    {
       "titre": "Magic Knight Rayearth (2026)",
       "titreJp": "Mahou Kishi Rayearth (2026)",
       "ep": 10,
@@ -548,7 +548,7 @@
       "titre": "Click Me All Over",
       "titreJp": "Mouse Cursor de Genjitsu wo Sousa Dekiru you ni Natta node, Onnanoko wo Ippai Click Shimasu",
       "ep": 8,
-      "ago": "10d",
+      "ago": "11d",
       "img": "cekmu",
       "ahId": "seeqp"
     },
@@ -569,7 +569,7 @@
       "ahId": "lcc9t"
     }
   ],
-  "updatedAt": "2026-12-17T16:14:48.824Z",
+  "updatedAt": "2026-12-17T20:55:06.218Z",
   "source": "github-actions",
   "count": 71
 }
