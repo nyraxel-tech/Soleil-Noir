@@ -4,7 +4,7 @@
       "titre": "Sgt. Frog (2026)",
       "titreJp": "Keroro Gunsou☆ (2026)",
       "ep": 12,
-      "ago": "?",
+      "ago": "6h",
       "img": "la1qi",
       "ahId": "kk3xm"
     },
@@ -12,7 +12,7 @@
       "titre": "Tokyo Revengers: Battle of Three Deities",
       "titreJp": "Tokyo Revengers: Santen Sensou-hen",
       "ep": 12,
-      "ago": "8h",
+      "ago": "13h",
       "img": "puty1",
       "ahId": "kybuw"
     },
@@ -20,7 +20,7 @@
       "titre": "Sorry About My Little Brothers",
       "titreJp": "Uchi no Otouto-domo ga Sumimasen",
       "ep": 24,
-      "ago": "9h",
+      "ago": "14h",
       "img": "9jn5c",
       "ahId": "ldpso"
     },
@@ -28,7 +28,7 @@
       "titre": "Tougen Anki: Nikko Kegon Falls Arc",
       "titreJp": "Tougen Anki: Nikko Kegon no Taki-hen",
       "ep": 12,
-      "ago": "9h",
+      "ago": "15h",
       "img": "5mopt",
       "ahId": "w5qns"
     },
@@ -36,7 +36,7 @@
       "titre": "Firefly Wedding",
       "titreJp": "Hotaru no Yomeiri",
       "ep": 11,
-      "ago": "9h",
+      "ago": "15h",
       "img": "3gndp",
       "ahId": "bhbnn"
     },
@@ -44,7 +44,7 @@
       "titre": "A Certain Dark Side's Item",
       "titreJp": "Toaru Anbu no ITEM",
       "ep": 10,
-      "ago": "10h",
+      "ago": "15h",
       "img": "rc25t",
       "ahId": "21bae"
     },
@@ -52,7 +52,7 @@
       "titre": "The Apothecary Diaries 3rd Season",
       "titreJp": "Kusuriya no Hitorigoto 3rd Season",
       "ep": 12,
-      "ago": "10h",
+      "ago": "16h",
       "img": "tv772",
       "ahId": "igk5o"
     },
@@ -60,7 +60,7 @@
       "titre": "Demons' Crest",
       "titreJp": "",
       "ep": 8,
-      "ago": "11h",
+      "ago": "16h",
       "img": "74mxx",
       "ahId": "949d8"
     },
@@ -569,7 +569,7 @@
       "ahId": "7p4ok"
     }
   ],
-  "updatedAt": "2026-12-19T01:52:01.310Z",
+  "updatedAt": "2026-12-19T07:24:38.437Z",
   "source": "github-actions",
   "count": 71
 }
