@@ -1,10 +1,34 @@
 {
   "animes": [
     {
+      "titre": "Magical Girl Raising Project: Restart",
+      "titreJp": "Mahou Shoujo Ikusei Keikaku: Restart",
+      "ep": 12,
+      "ago": "5h",
+      "img": "nb877",
+      "ahId": "nj39s"
+    },
+    {
+      "titre": "Uncle's Obsession with Cute Things",
+      "titreJp": "Oji-san wa Kawaii Mono ga Osuki.",
+      "ep": 1,
+      "ago": "6h",
+      "img": "gv3m0",
+      "ahId": "shbkv"
+    },
+    {
+      "titre": "Dragon Ball Super: Beerus",
+      "titreJp": "",
+      "ep": 9,
+      "ago": "6h",
+      "img": "ur0sz",
+      "ahId": "pynn3"
+    },
+    {
       "titre": "Psyren",
       "titreJp": "PSYЯEN",
       "ep": 9,
-      "ago": "1h",
+      "ago": "8h",
       "img": "w80sn",
       "ahId": "mc642"
     },
@@ -12,7 +36,7 @@
       "titre": "So What's Wrong with Getting Reborn as a Goblin?",
       "titreJp": "Tensei Goblin Dakedo Shitsumon Aru?",
       "ep": 12,
-      "ago": "3h",
+      "ago": "10h",
       "img": "tj4k5",
       "ahId": "b61c3"
     },
@@ -20,7 +44,7 @@
       "titre": "Magical Sisters Lulutto Lilly: Part II",
       "titreJp": "Mahou no Shimai Lulutto Lilly: Part II",
       "ep": 12,
-      "ago": "3h",
+      "ago": "10h",
       "img": "ff4ox",
       "ahId": "1klqo"
     },
@@ -28,7 +52,7 @@
       "titre": "Hi, I'm a Witch, and My Crush Wants Me to Make a Love Potion",
       "titreJp": "Doumo, Suki na Hito ni Horegusuri wo Iraisareta Majo desu.",
       "ep": 12,
-      "ago": "3h",
+      "ago": "10h",
       "img": "s3978",
       "ahId": "wdmtv"
     },
@@ -36,7 +60,7 @@
       "titre": "My Girlfriend's Friend",
       "titreJp": "Kanojo no Tomodachi",
       "ep": 12,
-      "ago": "23h",
+      "ago": "1d",
       "img": "mkfn9",
       "ahId": "qbeo7"
     },
@@ -47,14 +71,6 @@
       "ago": "1d",
       "img": "9fe3j",
       "ahId": "ostyz"
-    },
-    {
-      "titre": "Dragon Ball Super: Beerus",
-      "titreJp": "",
-      "ep": 11,
-      "ago": "1d",
-      "img": "ur0sz",
-      "ahId": "pynn3"
     },
     {
       "titre": "From Far Away",
@@ -105,14 +121,6 @@
       "ahId": "c2c8d"
     },
     {
-      "titre": "Uncle's Obsession with Cute Things",
-      "titreJp": "Oji-san wa Kawaii Mono ga Osuki.",
-      "ep": 12,
-      "ago": "1d",
-      "img": "gv3m0",
-      "ahId": "shbkv"
-    },
-    {
       "titre": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "titreJp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta no de, Ikkodate Mezashite Youhei Toshite Jiyuu ni Ikitai",
       "ep": 12,
@@ -156,7 +164,7 @@
       "titre": "Spare Me, Great Lord! 2",
       "titreJp": "Dawang Raoming 2",
       "ep": 12,
-      "ago": "1d",
+      "ago": "2d",
       "img": "yqnjx",
       "ahId": "5v2pe"
     },
@@ -164,7 +172,7 @@
       "titre": "Spare Me, Great Lord!",
       "titreJp": "Dawang Raoming",
       "ep": 12,
-      "ago": "1d",
+      "ago": "2d",
       "img": "du2qd",
       "ahId": "w68od"
     },
@@ -172,7 +180,7 @@
       "titre": "Spare Me, Great Lord! 3",
       "titreJp": "Dawang Raoming 3",
       "ep": 14,
-      "ago": "1d",
+      "ago": "2d",
       "img": "cud4x",
       "ahId": "tackf"
     },
@@ -180,7 +188,7 @@
       "titre": "Dreamland",
       "titreJp": "",
       "ep": 10,
-      "ago": "1d",
+      "ago": "2d",
       "img": "295vq",
       "ahId": "usmn1"
     },
@@ -188,7 +196,7 @@
       "titre": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
       "titreJp": "Kashita Maryoku wa &quot;Revolving Barai&quot; de Kyousei Choushuu",
       "ep": 12,
-      "ago": "1d",
+      "ago": "2d",
       "img": "rg75s",
       "ahId": "vm4bk"
     },
@@ -196,7 +204,7 @@
       "titre": "Horror Collector",
       "titreJp": "Kyoufu Collector",
       "ep": 11,
-      "ago": "1d",
+      "ago": "2d",
       "img": "od2aa",
       "ahId": "zt75v"
     },
@@ -204,7 +212,7 @@
       "titre": "Ranma 1/2 Season 3",
       "titreJp": "",
       "ep": 12,
-      "ago": "1d",
+      "ago": "2d",
       "img": "mzg0v",
       "ahId": "y5vk1"
     },
@@ -212,7 +220,7 @@
       "titre": "Black Clover 2nd Season",
       "titreJp": "",
       "ep": 12,
-      "ago": "1d",
+      "ago": "2d",
       "img": "82gob",
       "ahId": "0pqfl"
     },
@@ -220,7 +228,7 @@
       "titre": "Even the Student Council Has Its Holes!",
       "titreJp": "Seitokai ni mo Ana wa Aru!",
       "ep": 11,
-      "ago": "1d",
+      "ago": "2d",
       "img": "srr3a",
       "ahId": "9sero"
     },
@@ -228,7 +236,7 @@
       "titre": "Magical Explorer",
       "titreJp": "",
       "ep": 13,
-      "ago": "1d",
+      "ago": "2d",
       "img": "x1xv9",
       "ahId": "gve9a"
     },
@@ -316,7 +324,7 @@
       "titre": "Tokyo Revengers: Battle of Three Deities",
       "titreJp": "Tokyo Revengers: Santen Sensou-hen",
       "ep": 12,
-      "ago": "2d",
+      "ago": "3d",
       "img": "puty1",
       "ahId": "kybuw"
     },
@@ -324,7 +332,7 @@
       "titre": "Sorry About My Little Brothers",
       "titreJp": "Uchi no Otouto-domo ga Sumimasen",
       "ep": 24,
-      "ago": "2d",
+      "ago": "3d",
       "img": "9jn5c",
       "ahId": "ldpso"
     },
@@ -372,7 +380,7 @@
       "titre": "The Iceblade Sorcerer Shall Rule the World II",
       "titreJp": "Hyouken no Majutsushi ga Sekai wo Suberu II: Sekai Saikyou no Majutsushi de Aru Shounen wa, Majutsu Gakuin ni Nyuugakusuru",
       "ep": 11,
-      "ago": "3d",
+      "ago": "4d",
       "img": "zyq79",
       "ahId": "pnz3r"
     },
@@ -412,7 +420,7 @@
       "titre": "A Returner's Magic Should Be Special Season 2",
       "titreJp": "Kikansha no Mahou wa Tokubetsu desu 2nd Season, Gwihwanjaui Mabeobeun Teugbyeolhaeya Habnida 2nd Season",
       "ep": 11,
-      "ago": "4d",
+      "ago": "5d",
       "img": "d2tbz",
       "ahId": "9lgbi"
     },
@@ -420,7 +428,7 @@
       "titre": "Dandivine",
       "titreJp": "Juuou Bushin Dandivine",
       "ep": 11,
-      "ago": "4d",
+      "ago": "5d",
       "img": "4shz4",
       "ahId": "n6eej"
     },
@@ -476,7 +484,7 @@
       "titre": "Dark Machine: The Animation",
       "titreJp": "",
       "ep": 10,
-      "ago": "5d",
+      "ago": "6d",
       "img": "omysj",
       "ahId": "ds7ri"
     },
@@ -484,7 +492,7 @@
       "titre": "Red River",
       "titreJp": "Sora wa Akai Kawa no Hotori",
       "ep": 24,
-      "ago": "5d",
+      "ago": "6d",
       "img": "zh355",
       "ahId": "x48y1"
     },
@@ -492,7 +500,7 @@
       "titre": "Chitose Is in the Ramune Bottle: Part II",
       "titreJp": "Chitose-kun wa Ramune Bin no Naka: Part II",
       "ep": 10,
-      "ago": "5d",
+      "ago": "6d",
       "img": "t9yu1",
       "ahId": "heqac"
     },
@@ -545,14 +553,6 @@
       "ahId": "5um3o"
     },
     {
-      "titre": "Magical Girl Raising Project: Restart",
-      "titreJp": "Mahou Shoujo Ikusei Keikaku: Restart",
-      "ep": 11,
-      "ago": "6d",
-      "img": "nb877",
-      "ahId": "nj39s"
-    },
-    {
       "titre": "As a Reincarnated Aristocrat, I’ll Use My Appraisal Skill to Rise in the World Season 3",
       "titreJp": "Tensei Kizoku, Kantei Skill de Nariagaru Season 3",
       "ep": 12,
@@ -569,7 +569,7 @@
       "ahId": "khonj"
     }
   ],
-  "updatedAt": "2026-12-21T16:34:53.521Z",
+  "updatedAt": "2026-12-21T23:25:39.665Z",
   "source": "github-actions",
   "count": 71
 }
