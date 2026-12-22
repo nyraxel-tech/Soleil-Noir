@@ -4,7 +4,7 @@
       "titre": "Magical Girl Raising Project: Restart",
       "titreJp": "Mahou Shoujo Ikusei Keikaku: Restart",
       "ep": 12,
-      "ago": "5h",
+      "ago": "11h",
       "img": "nb877",
       "ahId": "nj39s"
     },
@@ -12,7 +12,7 @@
       "titre": "Uncle's Obsession with Cute Things",
       "titreJp": "Oji-san wa Kawaii Mono ga Osuki.",
       "ep": 1,
-      "ago": "6h",
+      "ago": "12h",
       "img": "gv3m0",
       "ahId": "shbkv"
     },
@@ -20,7 +20,7 @@
       "titre": "Dragon Ball Super: Beerus",
       "titreJp": "",
       "ep": 9,
-      "ago": "6h",
+      "ago": "12h",
       "img": "ur0sz",
       "ahId": "pynn3"
     },
@@ -28,7 +28,7 @@
       "titre": "Psyren",
       "titreJp": "PSYЯEN",
       "ep": 9,
-      "ago": "8h",
+      "ago": "14h",
       "img": "w80sn",
       "ahId": "mc642"
     },
@@ -36,7 +36,7 @@
       "titre": "So What's Wrong with Getting Reborn as a Goblin?",
       "titreJp": "Tensei Goblin Dakedo Shitsumon Aru?",
       "ep": 12,
-      "ago": "10h",
+      "ago": "16h",
       "img": "tj4k5",
       "ahId": "b61c3"
     },
@@ -44,7 +44,7 @@
       "titre": "Magical Sisters Lulutto Lilly: Part II",
       "titreJp": "Mahou no Shimai Lulutto Lilly: Part II",
       "ep": 12,
-      "ago": "10h",
+      "ago": "16h",
       "img": "ff4ox",
       "ahId": "1klqo"
     },
@@ -52,7 +52,7 @@
       "titre": "Hi, I'm a Witch, and My Crush Wants Me to Make a Love Potion",
       "titreJp": "Doumo, Suki na Hito ni Horegusuri wo Iraisareta Majo desu.",
       "ep": 12,
-      "ago": "10h",
+      "ago": "16h",
       "img": "s3978",
       "ahId": "wdmtv"
     },
@@ -316,7 +316,7 @@
       "titre": "Sgt. Frog (2026)",
       "titreJp": "Keroro Gunsou☆ (2026)",
       "ep": 12,
-      "ago": "2d",
+      "ago": "3d",
       "img": "la1qi",
       "ahId": "kk3xm"
     },
@@ -569,7 +569,7 @@
       "ahId": "khonj"
     }
   ],
-  "updatedAt": "2026-12-21T23:25:39.665Z",
+  "updatedAt": "2026-12-22T05:26:13.459Z",
   "source": "github-actions",
   "count": 71
 }
