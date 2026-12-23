@@ -4,7 +4,7 @@
       "titre": "Dark Machine: The Animation",
       "titreJp": "",
       "ep": 11,
-      "ago": "6h",
+      "ago": "12h",
       "img": "omysj",
       "ahId": "ds7ri"
     },
@@ -12,7 +12,7 @@
       "titre": "Dragon Ball Super: Beerus",
       "titreJp": "",
       "ep": 11,
-      "ago": "7h",
+      "ago": "13h",
       "img": "ur0sz",
       "ahId": "pynn3"
     },
@@ -20,7 +20,7 @@
       "titre": "Gensou Suikoden",
       "titreJp": "",
       "ep": 12,
-      "ago": "8h",
+      "ago": "14h",
       "img": "pyp4h",
       "ahId": "byfec"
     },
@@ -28,7 +28,7 @@
       "titre": "Uncle's Obsession with Cute Things",
       "titreJp": "Oji-san wa Kawaii Mono ga Osuki.",
       "ep": 12,
-      "ago": "8h",
+      "ago": "14h",
       "img": "gv3m0",
       "ahId": "shbkv"
     },
@@ -36,7 +36,7 @@
       "titre": "Chitose Is in the Ramune Bottle: Part II",
       "titreJp": "Chitose-kun wa Ramune Bin no Naka: Part II",
       "ep": 11,
-      "ago": "8h",
+      "ago": "14h",
       "img": "t9yu1",
       "ahId": "heqac"
     },
@@ -44,7 +44,7 @@
       "titre": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "titreJp": "Tsuihousareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Oukasuru. Ore wa Buki dake ja Naku, Arayuru Mono ni \\&quot;Kyouka Point\\&quot; wo Fuyo Dekiru Shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hito-tachi Daijoubu?",
       "ep": 12,
-      "ago": "9h",
+      "ago": "15h",
       "img": "3itp2",
       "ahId": "p3rtm"
     },
@@ -52,7 +52,7 @@
       "titre": "Super Psychic Policeman Chojo",
       "titreJp": "Choujun! Choujou-senpai",
       "ep": 12,
-      "ago": "10h",
+      "ago": "16h",
       "img": "h139a",
       "ahId": "zgr43"
     },
@@ -60,7 +60,7 @@
       "titre": "Battle Spirits [Re] Zekkai no Ku",
       "titreJp": "",
       "ep": 11,
-      "ago": "10h",
+      "ago": "16h",
       "img": "j18dk",
       "ahId": "1q18l"
     },
@@ -68,7 +68,7 @@
       "titre": "The Cold Sato-san is Only Sweet to Me",
       "titreJp": "Shio Taiou no Sato-san ga Ore ni dake Amai",
       "ep": 12,
-      "ago": "11h",
+      "ago": "17h",
       "img": "bxwjz",
       "ahId": "inver"
     },
@@ -76,7 +76,7 @@
       "titre": "Nia Liston: The Merciless Maiden",
       "titreJp": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
       "ep": 12,
-      "ago": "11h",
+      "ago": "17h",
       "img": "bp9jr",
       "ahId": "5um3o"
     },
@@ -380,7 +380,7 @@
       "titre": "Sgt. Frog (2026)",
       "titreJp": "Keroro Gunsou☆ (2026)",
       "ep": 12,
-      "ago": "3d",
+      "ago": "4d",
       "img": "la1qi",
       "ahId": "kk3xm"
     },
@@ -569,7 +569,7 @@
       "ahId": "khonj"
     }
   ],
-  "updatedAt": "2026-12-23T00:59:10.701Z",
+  "updatedAt": "2026-12-23T07:00:18.358Z",
   "source": "github-actions",
   "count": 71
 }
