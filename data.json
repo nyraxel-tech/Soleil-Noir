@@ -4,7 +4,7 @@
       "titre": "The Iceblade Sorcerer Shall Rule the World II",
       "titreJp": "Hyouken no Majutsushi ga Sekai wo Suberu II: Sekai Saikyou no Majutsushi de Aru Shounen wa, Majutsu Gakuin ni Nyuugakusuru",
       "ep": 12,
-      "ago": "3h",
+      "ago": "7h",
       "img": "zyq79",
       "ahId": "pnz3r"
     },
@@ -12,7 +12,7 @@
       "titre": "TETSURYO! Meet with Tetsudou Musume",
       "titreJp": "Tetsuryou! Meet with Tetsudou Musume",
       "ep": 12,
-      "ago": "5h",
+      "ago": "9h",
       "img": "o1rup",
       "ahId": "n7bzz"
     },
@@ -20,7 +20,7 @@
       "titre": "The Ramparts of Ice Season 2",
       "titreJp": "Koori no Jouheki Season 2, Ice Castle Wall Season 2",
       "ep": 13,
-      "ago": "5h",
+      "ago": "9h",
       "img": "3r8wc",
       "ahId": "l70lj"
     },
@@ -28,7 +28,7 @@
       "titre": "The Exiled Heavy Knight Knows How to Game the System",
       "titreJp": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
       "ep": 26,
-      "ago": "5h",
+      "ago": "9h",
       "img": "3ks09",
       "ahId": "6uopw"
     },
@@ -324,7 +324,7 @@
       "titre": "Spare Me, Great Lord! 2",
       "titreJp": "Dawang Raoming 2",
       "ep": 12,
-      "ago": "4d",
+      "ago": "5d",
       "img": "yqnjx",
       "ahId": "5v2pe"
     },
@@ -476,7 +476,7 @@
       "titre": "Sgt. Frog (2026)",
       "titreJp": "Keroro Gunsou☆ (2026)",
       "ep": 12,
-      "ago": "5d",
+      "ago": "6d",
       "img": "la1qi",
       "ahId": "kk3xm"
     },
@@ -569,7 +569,7 @@
       "ahId": "tx0yl"
     }
   ],
-  "updatedAt": "2026-12-24T21:54:38.457Z",
+  "updatedAt": "2026-12-25T02:07:38.568Z",
   "source": "github-actions",
   "count": 71
 }
