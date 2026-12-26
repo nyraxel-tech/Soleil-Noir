@@ -4,7 +4,7 @@
       "titre": "Welsh & Shedar",
       "titreJp": "Aoki Denshou Welsh &amp; Shedar",
       "ep": 9,
-      "ago": "5h",
+      "ago": "12h",
       "img": "zf9ws",
       "ahId": "azod8"
     },
@@ -12,7 +12,7 @@
       "titre": "Tokyo Revengers: Battle of Three Deities",
       "titreJp": "Tokyo Revengers: Santen Sensou-hen",
       "ep": 13,
-      "ago": "8h",
+      "ago": "15h",
       "img": "puty1",
       "ahId": "kybuw"
     },
@@ -20,7 +20,7 @@
       "titre": "Firefly Wedding",
       "titreJp": "Hotaru no Yomeiri",
       "ep": 12,
-      "ago": "10h",
+      "ago": "17h",
       "img": "3gndp",
       "ahId": "bhbnn"
     },
@@ -28,7 +28,7 @@
       "titre": "A Certain Dark Side's Item",
       "titreJp": "Toaru Anbu no ITEM",
       "ep": 11,
-      "ago": "11h",
+      "ago": "17h",
       "img": "rc25t",
       "ahId": "21bae"
     },
@@ -36,7 +36,7 @@
       "titre": "Demons' Crest",
       "titreJp": "",
       "ep": 9,
-      "ago": "14h",
+      "ago": "20h",
       "img": "74mxx",
       "ahId": "949d8"
     },
@@ -332,7 +332,7 @@
       "titre": "Aoashi Season 2",
       "titreJp": "",
       "ep": 12,
-      "ago": "5d",
+      "ago": "6d",
       "img": "ph45t",
       "ahId": "zgjwm"
     },
@@ -340,7 +340,7 @@
       "titre": "Ace of the Diamond: Act II 2nd Season - Part II",
       "titreJp": "Diamond no Ace: Act II 2nd Season - Part II,",
       "ep": 11,
-      "ago": "5d",
+      "ago": "6d",
       "img": "8c9hh",
       "ahId": "6zcxf"
     },
@@ -348,7 +348,7 @@
       "titre": "Mission: Yozakura Family Season 2 - Part II",
       "titreJp": "Yozakura-san Chi no Daisakusen Season 2 - Part II",
       "ep": 11,
-      "ago": "5d",
+      "ago": "6d",
       "img": "du10m",
       "ahId": "e0es6"
     },
@@ -356,7 +356,7 @@
       "titre": "Blue Box Season 2",
       "titreJp": "Ao no Hako Season 2",
       "ep": 11,
-      "ago": "5d",
+      "ago": "6d",
       "img": "d49hw",
       "ahId": "9f807"
     },
@@ -569,7 +569,7 @@
       "ahId": "x48y1"
     }
   ],
-  "updatedAt": "2026-12-26T02:43:42.871Z",
+  "updatedAt": "2026-12-26T09:23:05.637Z",
   "source": "github-actions",
   "count": 71
 }
