@@ -4,7 +4,7 @@
       "titre": "Welsh & Shedar",
       "titreJp": "Aoki Denshou Welsh &amp; Shedar",
       "ep": 9,
-      "ago": "1h",
+      "ago": "5h",
       "img": "zf9ws",
       "ahId": "azod8"
     },
@@ -12,7 +12,7 @@
       "titre": "Tokyo Revengers: Battle of Three Deities",
       "titreJp": "Tokyo Revengers: Santen Sensou-hen",
       "ep": 13,
-      "ago": "4h",
+      "ago": "8h",
       "img": "puty1",
       "ahId": "kybuw"
     },
@@ -20,7 +20,7 @@
       "titre": "Firefly Wedding",
       "titreJp": "Hotaru no Yomeiri",
       "ep": 12,
-      "ago": "6h",
+      "ago": "10h",
       "img": "3gndp",
       "ahId": "bhbnn"
     },
@@ -28,7 +28,7 @@
       "titre": "A Certain Dark Side's Item",
       "titreJp": "Toaru Anbu no ITEM",
       "ep": 11,
-      "ago": "6h",
+      "ago": "11h",
       "img": "rc25t",
       "ahId": "21bae"
     },
@@ -36,7 +36,7 @@
       "titre": "Demons' Crest",
       "titreJp": "",
       "ep": 9,
-      "ago": "9h",
+      "ago": "14h",
       "img": "74mxx",
       "ahId": "949d8"
     },
@@ -364,7 +364,7 @@
       "titre": "Spare Me, Great Lord! 2",
       "titreJp": "Dawang Raoming 2",
       "ep": 12,
-      "ago": "5d",
+      "ago": "6d",
       "img": "yqnjx",
       "ahId": "5v2pe"
     },
@@ -516,7 +516,7 @@
       "titre": "Sgt. Frog (2026)",
       "titreJp": "Keroro Gunsou☆ (2026)",
       "ep": 12,
-      "ago": "6d",
+      "ago": "7d",
       "img": "la1qi",
       "ahId": "kk3xm"
     },
@@ -569,7 +569,7 @@
       "ahId": "x48y1"
     }
   ],
-  "updatedAt": "2026-12-25T22:26:24.129Z",
+  "updatedAt": "2026-12-26T02:43:42.871Z",
   "source": "github-actions",
   "count": 71
 }
