@@ -12,7 +12,7 @@
       "titre": "Horror Collector",
       "titreJp": "Kyoufu Collector",
       "ep": 12,
-      "ago": "2h",
+      "ago": "6h",
       "img": "od2aa",
       "ahId": "zt75v"
     },
@@ -20,7 +20,7 @@
       "titre": "Black Clover 2nd Season",
       "titreJp": "",
       "ep": 13,
-      "ago": "4h",
+      "ago": "8h",
       "img": "82gob",
       "ahId": "0pqfl"
     },
@@ -28,7 +28,7 @@
       "titre": "The Seven Knights of the Marronnier Kingdom",
       "titreJp": "Marronnier Oukoku no Shichinin no Kishi",
       "ep": 12,
-      "ago": "4h",
+      "ago": "8h",
       "img": "cf05c",
       "ahId": "lcc9t"
     },
@@ -36,7 +36,7 @@
       "titre": "#I'm Looking For a Zombie",
       "titreJp": "#Zombie Sagashitemasu",
       "ep": 12,
-      "ago": "4h",
+      "ago": "9h",
       "img": "j5hvj",
       "ahId": "lfdvl"
     },
@@ -44,7 +44,7 @@
       "titre": "Detective Conan",
       "titreJp": "Case Closed, Meitantei Conan",
       "ep": 1225,
-      "ago": "7h",
+      "ago": "11h",
       "img": "lx86z",
       "ahId": "y9prb"
     },
@@ -52,7 +52,7 @@
       "titre": "Spare Me, Great Lord! 3",
       "titreJp": "Dawang Raoming 3",
       "ep": 15,
-      "ago": "7h",
+      "ago": "11h",
       "img": "cud4x",
       "ahId": "tackf"
     },
@@ -60,7 +60,7 @@
       "titre": "Ghost Meets Gal!",
       "titreJp": "",
       "ep": 14,
-      "ago": "7h",
+      "ago": "12h",
       "img": "3jxai",
       "ahId": "k921x"
     },
@@ -68,7 +68,7 @@
       "titre": "The Vermilion Mask",
       "titreJp": "Shuiro no Kamen",
       "ep": 12,
-      "ago": "10h",
+      "ago": "14h",
       "img": "mmdhs",
       "ahId": "j1ywu"
     },
@@ -76,7 +76,7 @@
       "titre": "Welsh & Shedar",
       "titreJp": "Aoki Denshou Welsh &amp; Shedar",
       "ep": 9,
-      "ago": "22h",
+      "ago": "1d",
       "img": "zf9ws",
       "ahId": "azod8"
     },
@@ -436,7 +436,7 @@
       "titre": "Spare Me, Great Lord! 2",
       "titreJp": "Dawang Raoming 2",
       "ep": 12,
-      "ago": "6d",
+      "ago": "7d",
       "img": "yqnjx",
       "ahId": "5v2pe"
     },
@@ -444,7 +444,7 @@
       "titre": "Spare Me, Great Lord!",
       "titreJp": "Dawang Raoming",
       "ep": 12,
-      "ago": "6d",
+      "ago": "7d",
       "img": "du2qd",
       "ahId": "w68od"
     },
@@ -569,7 +569,7 @@
       "ahId": "x48y1"
     }
   ],
-  "updatedAt": "2026-12-26T20:00:32.632Z",
+  "updatedAt": "2026-12-27T00:19:26.620Z",
   "source": "github-actions",
   "count": 71
 }
