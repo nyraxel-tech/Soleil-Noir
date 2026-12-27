@@ -1,10 +1,42 @@
 {
   "animes": [
     {
+      "titre": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "titreJp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta no de, Ikkodate Mezashite Youhei Toshite Jiyuu ni Ikitai",
+      "ep": 13,
+      "ago": "?",
+      "img": "s96ye",
+      "ahId": "d6wf8"
+    },
+    {
+      "titre": "Spirit Circle",
+      "titreJp": "",
+      "ep": 7,
+      "ago": "1h",
+      "img": "j4x7l",
+      "ahId": "xwogs"
+    },
+    {
+      "titre": "Mission: Yozakura Family Season 2 - Part II",
+      "titreJp": "Yozakura-san Chi no Daisakusen Season 2 - Part II",
+      "ep": 12,
+      "ago": "3h",
+      "img": "du10m",
+      "ahId": "e0es6"
+    },
+    {
+      "titre": "Blue Box Season 2",
+      "titreJp": "Ao no Hako Season 2",
+      "ep": 12,
+      "ago": "3h",
+      "img": "d49hw",
+      "ahId": "9f807"
+    },
+    {
       "titre": "Even the Student Council Has Its Holes!",
       "titreJp": "Seitokai ni mo Ana wa Aru!",
       "ep": 12,
-      "ago": "6h",
+      "ago": "14h",
       "img": "srr3a",
       "ahId": "9sero"
     },
@@ -12,7 +44,7 @@
       "titre": "Horror Collector",
       "titreJp": "Kyoufu Collector",
       "ep": 12,
-      "ago": "13h",
+      "ago": "20h",
       "img": "od2aa",
       "ahId": "zt75v"
     },
@@ -20,7 +52,7 @@
       "titre": "Black Clover 2nd Season",
       "titreJp": "",
       "ep": 13,
-      "ago": "15h",
+      "ago": "22h",
       "img": "82gob",
       "ahId": "0pqfl"
     },
@@ -28,7 +60,7 @@
       "titre": "The Seven Knights of the Marronnier Kingdom",
       "titreJp": "Marronnier Oukoku no Shichinin no Kishi",
       "ep": 12,
-      "ago": "15h",
+      "ago": "22h",
       "img": "cf05c",
       "ahId": "lcc9t"
     },
@@ -36,7 +68,7 @@
       "titre": "#I'm Looking For a Zombie",
       "titreJp": "#Zombie Sagashitemasu",
       "ep": 12,
-      "ago": "15h",
+      "ago": "22h",
       "img": "j5hvj",
       "ahId": "lfdvl"
     },
@@ -44,7 +76,7 @@
       "titre": "Detective Conan",
       "titreJp": "Case Closed, Meitantei Conan",
       "ep": 1225,
-      "ago": "18h",
+      "ago": "1d",
       "img": "lx86z",
       "ahId": "y9prb"
     },
@@ -52,7 +84,7 @@
       "titre": "Spare Me, Great Lord! 3",
       "titreJp": "Dawang Raoming 3",
       "ep": 15,
-      "ago": "18h",
+      "ago": "1d",
       "img": "cud4x",
       "ahId": "tackf"
     },
@@ -60,7 +92,7 @@
       "titre": "Ghost Meets Gal!",
       "titreJp": "",
       "ep": 14,
-      "ago": "18h",
+      "ago": "1d",
       "img": "3jxai",
       "ahId": "k921x"
     },
@@ -68,7 +100,7 @@
       "titre": "The Vermilion Mask",
       "titreJp": "Shuiro no Kamen",
       "ep": 12,
-      "ago": "21h",
+      "ago": "1d",
       "img": "mmdhs",
       "ahId": "j1ywu"
     },
@@ -108,7 +140,7 @@
       "titre": "Demons' Crest",
       "titreJp": "",
       "ep": 9,
-      "ago": "1d",
+      "ago": "2d",
       "img": "74mxx",
       "ahId": "949d8"
     },
@@ -188,7 +220,7 @@
       "titre": "The Detective Is Already Dead. Season 2",
       "titreJp": "Tanmoshi, Tantei wa mou, Shindeiru. Season 2",
       "ep": 12,
-      "ago": "3d",
+      "ago": "4d",
       "img": "wve78",
       "ahId": "9j16y"
     },
@@ -196,7 +228,7 @@
       "titre": "The World’s Strongest Witch",
       "titreJp": "Sekai Saikyou no Majo, Hajimemashita: Watashi dake &quot;Kouryaku Site&quot; wo Mireru Sekai de Jiyuu ni Ikimasu",
       "ep": 12,
-      "ago": "3d",
+      "ago": "4d",
       "img": "5ulec",
       "ahId": "b8gl1"
     },
@@ -204,7 +236,7 @@
       "titre": "Sasaki and Peeps Season 2",
       "titreJp": "Sasaki to Pi-chan Season 2",
       "ep": 12,
-      "ago": "3d",
+      "ago": "4d",
       "img": "a1k9a",
       "ahId": "ick60"
     },
@@ -276,7 +308,7 @@
       "titre": "The Cold Sato-san is Only Sweet to Me",
       "titreJp": "Shio Taiou no Sato-san ga Ore ni dake Amai",
       "ep": 12,
-      "ago": "4d",
+      "ago": "5d",
       "img": "bxwjz",
       "ahId": "inver"
     },
@@ -284,7 +316,7 @@
       "titre": "Nia Liston: The Merciless Maiden",
       "titreJp": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
       "ep": 12,
-      "ago": "4d",
+      "ago": "5d",
       "img": "bp9jr",
       "ahId": "5um3o"
     },
@@ -308,7 +340,7 @@
       "titre": "So What's Wrong with Getting Reborn as a Goblin?",
       "titreJp": "Tensei Goblin Dakedo Shitsumon Aru?",
       "ep": 12,
-      "ago": "5d",
+      "ago": "6d",
       "img": "tj4k5",
       "ahId": "b61c3"
     },
@@ -316,7 +348,7 @@
       "titre": "Magical Sisters Lulutto Lilly: Part II",
       "titreJp": "Mahou no Shimai Lulutto Lilly: Part II",
       "ep": 12,
-      "ago": "5d",
+      "ago": "6d",
       "img": "ff4ox",
       "ahId": "1klqo"
     },
@@ -324,7 +356,7 @@
       "titre": "Hi, I'm a Witch, and My Crush Wants Me to Make a Love Potion",
       "titreJp": "Doumo, Suki na Hito ni Horegusuri wo Iraisareta Majo desu.",
       "ep": 12,
-      "ago": "5d",
+      "ago": "6d",
       "img": "s3978",
       "ahId": "wdmtv"
     },
@@ -393,18 +425,10 @@
       "ahId": "c2c8d"
     },
     {
-      "titre": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "titreJp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta no de, Ikkodate Mezashite Youhei Toshite Jiyuu ni Ikitai",
-      "ep": 12,
-      "ago": "6d",
-      "img": "s96ye",
-      "ahId": "d6wf8"
-    },
-    {
       "titre": "Aoashi Season 2",
       "titreJp": "",
       "ep": 12,
-      "ago": "6d",
+      "ago": "7d",
       "img": "ph45t",
       "ahId": "zgjwm"
     },
@@ -412,25 +436,9 @@
       "titre": "Ace of the Diamond: Act II 2nd Season - Part II",
       "titreJp": "Diamond no Ace: Act II 2nd Season - Part II,",
       "ep": 11,
-      "ago": "6d",
+      "ago": "7d",
       "img": "8c9hh",
       "ahId": "6zcxf"
-    },
-    {
-      "titre": "Mission: Yozakura Family Season 2 - Part II",
-      "titreJp": "Yozakura-san Chi no Daisakusen Season 2 - Part II",
-      "ep": 11,
-      "ago": "6d",
-      "img": "du10m",
-      "ahId": "e0es6"
-    },
-    {
-      "titre": "Blue Box Season 2",
-      "titreJp": "Ao no Hako Season 2",
-      "ep": 11,
-      "ago": "6d",
-      "img": "d49hw",
-      "ahId": "9f807"
     },
     {
       "titre": "Spare Me, Great Lord! 2",
@@ -492,7 +500,7 @@
       "titre": "Romelia War Chronicle",
       "titreJp": "Romelia Senki: Hakushaku Reijou, Maou wo Taoshita Ato mo Jinrui Yabasou dakara Guntai Soshikisuru",
       "ep": 12,
-      "ago": "7d",
+      "ago": "8d",
       "img": "ucpu2",
       "ahId": "5u4aa"
     },
@@ -500,7 +508,7 @@
       "titre": "A Tale of the Secret Saint",
       "titreJp": "Tenseishita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
       "ep": 13,
-      "ago": "7d",
+      "ago": "8d",
       "img": "ffres",
       "ahId": "tbd2z"
     },
@@ -508,7 +516,7 @@
       "titre": "Pokemon Horizons: The Series",
       "titreJp": "Pocket Monsters (2023)",
       "ep": 162,
-      "ago": "7d",
+      "ago": "8d",
       "img": "9fsft",
       "ahId": "9v661"
     },
@@ -548,7 +556,7 @@
       "titre": "FX Fighter Kurumi-chan",
       "titreJp": "FX Senshi Kurumi-chan",
       "ep": 12,
-      "ago": "9d",
+      "ago": "10d",
       "img": "pra1c",
       "ahId": "3vz59"
     },
@@ -559,17 +567,9 @@
       "ago": "10d",
       "img": "x4uyc",
       "ahId": "x0r48"
-    },
-    {
-      "titre": "Red River",
-      "titreJp": "Sora wa Akai Kawa no Hotori",
-      "ep": 24,
-      "ago": "11d",
-      "img": "zh355",
-      "ahId": "x48y1"
     }
   ],
-  "updatedAt": "2026-12-27T06:48:51.015Z",
+  "updatedAt": "2026-12-27T14:10:58.999Z",
   "source": "github-actions",
   "count": 71
 }
