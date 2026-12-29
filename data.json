@@ -4,7 +4,7 @@
       "titre": "Psyren",
       "titreJp": "PSYЯEN",
       "ep": 10,
-      "ago": "8h",
+      "ago": "15h",
       "img": "w80sn",
       "ahId": "mc642"
     },
@@ -92,7 +92,7 @@
       "titre": "Even the Student Council Has Its Holes!",
       "titreJp": "Seitokai ni mo Ana wa Aru!",
       "ep": 12,
-      "ago": "1d",
+      "ago": "2d",
       "img": "srr3a",
       "ahId": "9sero"
     },
@@ -532,7 +532,7 @@
       "titre": "Sgt. Frog (2026)",
       "titreJp": "Keroro Gunsou☆ (2026)",
       "ep": 12,
-      "ago": "9d",
+      "ago": "10d",
       "img": "la1qi",
       "ahId": "kk3xm"
     },
@@ -569,7 +569,7 @@
       "ahId": "3vz59"
     }
   ],
-  "updatedAt": "2026-12-28T23:37:29.190Z",
+  "updatedAt": "2026-12-29T05:49:22.593Z",
   "source": "github-actions",
   "count": 71
 }
