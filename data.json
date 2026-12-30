@@ -4,7 +4,7 @@
       "titre": "Welsh & Shedar",
       "titreJp": "Aoki Denshou Welsh &amp; Shedar",
       "ep": 9,
-      "ago": "7h",
+      "ago": "15h",
       "img": "zf9ws",
       "ahId": "azod8"
     },
@@ -12,7 +12,7 @@
       "titre": "Battle Spirits [Re] Zekkai no Ku",
       "titreJp": "",
       "ep": 12,
-      "ago": "11h",
+      "ago": "19h",
       "img": "j18dk",
       "ahId": "1q18l"
     },
@@ -172,7 +172,7 @@
       "titre": "The Vermilion Mask",
       "titreJp": "Shuiro no Kamen",
       "ep": 12,
-      "ago": "3d",
+      "ago": "4d",
       "img": "mmdhs",
       "ahId": "j1ywu"
     },
@@ -444,7 +444,7 @@
       "titre": "Aoashi Season 2",
       "titreJp": "",
       "ep": 12,
-      "ago": "9d",
+      "ago": "10d",
       "img": "ph45t",
       "ahId": "zgjwm"
     },
@@ -524,7 +524,7 @@
       "titre": "Pokemon Horizons: The Series",
       "titreJp": "Pocket Monsters (2023)",
       "ep": 162,
-      "ago": "10d",
+      "ago": "11d",
       "img": "9fsft",
       "ahId": "9v661"
     },
@@ -569,7 +569,7 @@
       "ahId": "3vz59"
     }
   ],
-  "updatedAt": "2026-12-30T02:23:32.397Z",
+  "updatedAt": "2026-12-30T10:15:21.939Z",
   "source": "github-actions",
   "count": 71
 }
