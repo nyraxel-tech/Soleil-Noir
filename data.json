@@ -4,7 +4,7 @@
       "titre": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
       "titreJp": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to naru",
       "ep": 1,
-      "ago": "2h",
+      "ago": "8h",
       "img": "034nz",
       "ahId": "t5mfe"
     },
@@ -12,7 +12,7 @@
       "titre": "Paws & Palaces",
       "titreJp": "Zi Jin: Yu Miao Fang, Forbidden City: Impurrial  Cat Room",
       "ep": 16,
-      "ago": "3h",
+      "ago": "9h",
       "img": "xjf8h",
       "ahId": "rlpm0"
     },
@@ -20,7 +20,7 @@
       "titre": "The Detective Is Already Dead. Season 2",
       "titreJp": "Tanmoshi, Tantei wa mou, Shindeiru. Season 2",
       "ep": 13,
-      "ago": "4h",
+      "ago": "10h",
       "img": "wve78",
       "ahId": "9j16y"
     },
@@ -28,7 +28,7 @@
       "titre": "Disney: Twisted-Wonderland the Animation - Episode of Savanaclaw",
       "titreJp": "",
       "ep": 2,
-      "ago": "5h",
+      "ago": "11h",
       "img": "ov75j",
       "ahId": "yo5oq"
     },
@@ -36,7 +36,7 @@
       "titre": "Welsh & Shedar",
       "titreJp": "Aoki Denshou Welsh &amp; Shedar",
       "ep": 9,
-      "ago": "23h",
+      "ago": "1d",
       "img": "zf9ws",
       "ahId": "azod8"
     },
@@ -60,7 +60,7 @@
       "titre": "GROTESQQQUE",
       "titreJp": "",
       "ep": 3,
-      "ago": "2d",
+      "ago": "3d",
       "img": "8r1on",
       "ahId": "ituqf"
     },
@@ -140,7 +140,7 @@
       "titre": "Even the Student Council Has Its Holes!",
       "titreJp": "Seitokai ni mo Ana wa Aru!",
       "ep": 12,
-      "ago": "3d",
+      "ago": "4d",
       "img": "srr3a",
       "ahId": "9sero"
     },
@@ -380,7 +380,7 @@
       "titre": "Magical Girl Raising Project: Restart",
       "titreJp": "Mahou Shoujo Ikusei Keikaku: Restart",
       "ep": 12,
-      "ago": "8d",
+      "ago": "9d",
       "img": "nb877",
       "ahId": "nj39s"
     },
@@ -460,7 +460,7 @@
       "titre": "Spare Me, Great Lord! 2",
       "titreJp": "Dawang Raoming 2",
       "ep": 12,
-      "ago": "10d",
+      "ago": "11d",
       "img": "yqnjx",
       "ahId": "5v2pe"
     },
@@ -468,7 +468,7 @@
       "titre": "Spare Me, Great Lord!",
       "titreJp": "Dawang Raoming",
       "ep": 12,
-      "ago": "10d",
+      "ago": "11d",
       "img": "du2qd",
       "ahId": "w68od"
     },
@@ -476,7 +476,7 @@
       "titre": "Dreamland",
       "titreJp": "",
       "ep": 10,
-      "ago": "10d",
+      "ago": "11d",
       "img": "295vq",
       "ahId": "usmn1"
     },
@@ -569,7 +569,7 @@
       "ahId": "igk5o"
     }
   ],
-  "updatedAt": "2026-12-30T18:14:08.025Z",
+  "updatedAt": "2026-12-31T00:17:41.761Z",
   "source": "github-actions",
   "count": 71
 }
