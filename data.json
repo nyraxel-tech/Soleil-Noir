@@ -1,10 +1,18 @@
 {
   "animes": [
     {
+      "titre": "Welsh & Shedar",
+      "titreJp": "Aoki Denshou Welsh &amp; Shedar",
+      "ep": 10,
+      "ago": "3h",
+      "img": "zf9ws",
+      "ahId": "azod8"
+    },
+    {
       "titre": "Monogatari Series Off & Monster Season: Karen Ogre",
       "titreJp": "Monogatari Series: Off &amp; Monster Season - Wazamonogatari: Karen Ogre",
       "ep": 2,
-      "ago": "5h",
+      "ago": "10h",
       "img": "ugaeb",
       "ahId": "c4pyr"
     },
@@ -12,7 +20,7 @@
       "titre": "The Fledgling Demon Lord's Starter Shop",
       "titreJp": "Sudachi no Maoujou",
       "ep": 1,
-      "ago": "7h",
+      "ago": "11h",
       "img": "vfamp",
       "ahId": "yuf3c"
     },
@@ -20,7 +28,7 @@
       "titre": "Star Gate",
       "titreJp": "Xing Men",
       "ep": 2,
-      "ago": "19h",
+      "ago": "1d",
       "img": "do4nk",
       "ahId": "kllrg"
     },
@@ -55,14 +63,6 @@
       "ago": "1d",
       "img": "ov75j",
       "ahId": "yo5oq"
-    },
-    {
-      "titre": "Welsh & Shedar",
-      "titreJp": "Aoki Denshou Welsh &amp; Shedar",
-      "ep": 9,
-      "ago": "2d",
-      "img": "zf9ws",
-      "ahId": "azod8"
     },
     {
       "titre": "Battle Spirits [Re] Zekkai no Ku",
@@ -164,7 +164,7 @@
       "titre": "Even the Student Council Has Its Holes!",
       "titreJp": "Seitokai ni mo Ana wa Aru!",
       "ep": 12,
-      "ago": "4d",
+      "ago": "5d",
       "img": "srr3a",
       "ahId": "9sero"
     },
@@ -484,7 +484,7 @@
       "titre": "Spare Me, Great Lord! 2",
       "titreJp": "Dawang Raoming 2",
       "ep": 12,
-      "ago": "11d",
+      "ago": "12d",
       "img": "yqnjx",
       "ahId": "5v2pe"
     },
@@ -564,12 +564,12 @@
       "titre": "Sgt. Frog (2026)",
       "titreJp": "Keroro Gunsou☆ (2026)",
       "ep": 12,
-      "ago": "12d",
+      "ago": "13d",
       "img": "la1qi",
       "ahId": "kk3xm"
     }
   ],
-  "updatedAt": "2026-12-31T21:43:35.359Z",
+  "updatedAt": "2027-01-01T02:23:40.512Z",
   "source": "github-actions",
   "count": 71
 }
