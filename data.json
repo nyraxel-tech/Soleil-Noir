@@ -1,10 +1,18 @@
 {
   "animes": [
     {
+      "titre": "Welsh & Shedar",
+      "titreJp": "Aoki Denshou Welsh &amp; Shedar",
+      "ep": 10,
+      "ago": "4h",
+      "img": "zf9ws",
+      "ahId": "azod8"
+    },
+    {
       "titre": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
       "titreJp": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
       "ep": 1,
-      "ago": "?",
+      "ago": "5h",
       "img": "cosvj",
       "ahId": "rxvdo"
     },
@@ -12,7 +20,7 @@
       "titre": "Shin Oishinbo",
       "titreJp": "Oishinbo (New)",
       "ep": 1,
-      "ago": "?",
+      "ago": "6h",
       "img": "wd6c7",
       "ahId": "gl5qb"
     },
@@ -20,7 +28,7 @@
       "titre": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
       "titreJp": "Odebu Akujo ni Tenseishitara, nazeka Last Boss Ouji-sama ni Shuuchakusareteimasu",
       "ep": 1,
-      "ago": "4h",
+      "ago": "9h",
       "img": "n36fo",
       "ahId": "b2exl"
     },
@@ -28,17 +36,9 @@
       "titre": "Demons' Crest",
       "titreJp": "",
       "ep": 10,
-      "ago": "6h",
+      "ago": "12h",
       "img": "74mxx",
       "ahId": "949d8"
-    },
-    {
-      "titre": "Welsh & Shedar",
-      "titreJp": "Aoki Denshou Welsh &amp; Shedar",
-      "ep": 10,
-      "ago": "19h",
-      "img": "zf9ws",
-      "ahId": "azod8"
     },
     {
       "titre": "Monogatari Series Off & Monster Season: Karen Ogre",
@@ -116,7 +116,7 @@
       "titre": "GROTESQQQUE",
       "titreJp": "",
       "ep": 3,
-      "ago": "4d",
+      "ago": "5d",
       "img": "8r1on",
       "ahId": "ituqf"
     },
@@ -196,7 +196,7 @@
       "titre": "Even the Student Council Has Its Holes!",
       "titreJp": "Seitokai ni mo Ana wa Aru!",
       "ep": 12,
-      "ago": "5d",
+      "ago": "6d",
       "img": "srr3a",
       "ahId": "9sero"
     },
@@ -508,7 +508,7 @@
       "titre": "Spare Me, Great Lord! 2",
       "titreJp": "Dawang Raoming 2",
       "ep": 12,
-      "ago": "12d",
+      "ago": "13d",
       "img": "yqnjx",
       "ahId": "5v2pe"
     },
@@ -516,7 +516,7 @@
       "titre": "Spare Me, Great Lord!",
       "titreJp": "Dawang Raoming",
       "ep": 12,
-      "ago": "12d",
+      "ago": "13d",
       "img": "du2qd",
       "ahId": "w68od"
     },
@@ -524,7 +524,7 @@
       "titre": "Dreamland",
       "titreJp": "",
       "ep": 10,
-      "ago": "12d",
+      "ago": "13d",
       "img": "295vq",
       "ahId": "usmn1"
     },
@@ -569,7 +569,7 @@
       "ahId": "5u4aa"
     }
   ],
-  "updatedAt": "2027-01-01T18:41:54.113Z",
+  "updatedAt": "2027-01-02T00:26:02.777Z",
   "source": "github-actions",
   "count": 71
 }
