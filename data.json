@@ -1,10 +1,34 @@
 {
   "animes": [
     {
+      "titre": "The Cat and the Dragon",
+      "titreJp": "Neko to Ryuu",
+      "ep": 12,
+      "ago": "1h",
+      "img": "828yy",
+      "ahId": "9zg3f"
+    },
+    {
+      "titre": "The Cat and the Dragon 2",
+      "titreJp": "Neko to Ryuu 2",
+      "ep": 1,
+      "ago": "1h",
+      "img": "r12g6",
+      "ahId": "5ezhd"
+    },
+    {
+      "titre": "Spare Me, Great Lord! 3",
+      "titreJp": "Dawang Raoming 3",
+      "ep": 16,
+      "ago": "2h",
+      "img": "cud4x",
+      "ahId": "tackf"
+    },
+    {
       "titre": "Welsh & Shedar",
       "titreJp": "Aoki Denshou Welsh &amp; Shedar",
       "ep": 10,
-      "ago": "11h",
+      "ago": "19h",
       "img": "zf9ws",
       "ahId": "azod8"
     },
@@ -12,7 +36,7 @@
       "titre": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
       "titreJp": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
       "ep": 1,
-      "ago": "12h",
+      "ago": "20h",
       "img": "cosvj",
       "ahId": "rxvdo"
     },
@@ -20,7 +44,7 @@
       "titre": "Shin Oishinbo",
       "titreJp": "Oishinbo (New)",
       "ep": 1,
-      "ago": "13h",
+      "ago": "20h",
       "img": "wd6c7",
       "ahId": "gl5qb"
     },
@@ -28,7 +52,7 @@
       "titre": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
       "titreJp": "Odebu Akujo ni Tenseishitara, nazeka Last Boss Ouji-sama ni Shuuchakusareteimasu",
       "ep": 1,
-      "ago": "16h",
+      "ago": "1d",
       "img": "n36fo",
       "ahId": "b2exl"
     },
@@ -36,7 +60,7 @@
       "titre": "Demons' Crest",
       "titreJp": "",
       "ep": 10,
-      "ago": "19h",
+      "ago": "1d",
       "img": "74mxx",
       "ahId": "949d8"
     },
@@ -52,7 +76,7 @@
       "titre": "The Fledgling Demon Lord's Starter Shop",
       "titreJp": "Sudachi no Maoujou",
       "ep": 1,
-      "ago": "1d",
+      "ago": "2d",
       "img": "vfamp",
       "ahId": "yuf3c"
     },
@@ -76,7 +100,7 @@
       "titre": "Paws & Palaces",
       "titreJp": "Zi Jin: Yu Miao Fang, Forbidden City: Impurrial  Cat Room",
       "ep": 16,
-      "ago": "2d",
+      "ago": "3d",
       "img": "xjf8h",
       "ahId": "rlpm0"
     },
@@ -84,7 +108,7 @@
       "titre": "The Detective Is Already Dead. Season 2",
       "titreJp": "Tanmoshi, Tantei wa mou, Shindeiru. Season 2",
       "ep": 13,
-      "ago": "2d",
+      "ago": "3d",
       "img": "wve78",
       "ahId": "9j16y"
     },
@@ -92,7 +116,7 @@
       "titre": "Disney: Twisted-Wonderland the Animation - Episode of Savanaclaw",
       "titreJp": "",
       "ep": 2,
-      "ago": "2d",
+      "ago": "3d",
       "img": "ov75j",
       "ahId": "yo5oq"
     },
@@ -100,7 +124,7 @@
       "titre": "Battle Spirits [Re] Zekkai no Ku",
       "titreJp": "",
       "ep": 12,
-      "ago": "3d",
+      "ago": "4d",
       "img": "j18dk",
       "ahId": "1q18l"
     },
@@ -108,7 +132,7 @@
       "titre": "Psyren",
       "titreJp": "PSYЯEN",
       "ep": 10,
-      "ago": "4d",
+      "ago": "5d",
       "img": "w80sn",
       "ahId": "mc642"
     },
@@ -156,7 +180,7 @@
       "titre": "Full Clearing Another World under a Goddess with Zero Believers",
       "titreJp": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "ep": 12,
-      "ago": "5d",
+      "ago": "6d",
       "img": "qst8x",
       "ahId": "klx41"
     },
@@ -164,7 +188,7 @@
       "titre": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "titreJp": "Mezametara Saikyou Soubi to Uchuusen-mochi datta no de, Ikkodate Mezashite Youhei Toshite Jiyuu ni Ikitai",
       "ep": 13,
-      "ago": "5d",
+      "ago": "6d",
       "img": "s96ye",
       "ahId": "d6wf8"
     },
@@ -172,7 +196,7 @@
       "titre": "Spirit Circle",
       "titreJp": "",
       "ep": 7,
-      "ago": "5d",
+      "ago": "6d",
       "img": "j4x7l",
       "ahId": "xwogs"
     },
@@ -180,7 +204,7 @@
       "titre": "Mission: Yozakura Family Season 2 - Part II",
       "titreJp": "Yozakura-san Chi no Daisakusen Season 2 - Part II",
       "ep": 12,
-      "ago": "5d",
+      "ago": "6d",
       "img": "du10m",
       "ahId": "e0es6"
     },
@@ -188,7 +212,7 @@
       "titre": "Blue Box Season 2",
       "titreJp": "Ao no Hako Season 2",
       "ep": 12,
-      "ago": "5d",
+      "ago": "6d",
       "img": "d49hw",
       "ahId": "9f807"
     },
@@ -236,23 +260,15 @@
       "titre": "Detective Conan",
       "titreJp": "Case Closed, Meitantei Conan",
       "ep": 1225,
-      "ago": "6d",
+      "ago": "7d",
       "img": "lx86z",
       "ahId": "y9prb"
-    },
-    {
-      "titre": "Spare Me, Great Lord! 3",
-      "titreJp": "Dawang Raoming 3",
-      "ep": 15,
-      "ago": "6d",
-      "img": "cud4x",
-      "ahId": "tackf"
     },
     {
       "titre": "Ghost Meets Gal!",
       "titreJp": "",
       "ep": 14,
-      "ago": "6d",
+      "ago": "7d",
       "img": "3jxai",
       "ahId": "k921x"
     },
@@ -260,7 +276,7 @@
       "titre": "The Vermilion Mask",
       "titreJp": "Shuiro no Kamen",
       "ep": 12,
-      "ago": "6d",
+      "ago": "7d",
       "img": "mmdhs",
       "ahId": "j1ywu"
     },
@@ -348,7 +364,7 @@
       "titre": "The World’s Strongest Witch",
       "titreJp": "Sekai Saikyou no Majo, Hajimemashita: Watashi dake &quot;Kouryaku Site&quot; wo Mireru Sekai de Jiyuu ni Ikimasu",
       "ep": 12,
-      "ago": "9d",
+      "ago": "10d",
       "img": "5ulec",
       "ahId": "b8gl1"
     },
@@ -356,7 +372,7 @@
       "titre": "Sasaki and Peeps Season 2",
       "titreJp": "Sasaki to Pi-chan Season 2",
       "ep": 12,
-      "ago": "9d",
+      "ago": "10d",
       "img": "a1k9a",
       "ahId": "ick60"
     },
@@ -404,7 +420,7 @@
       "titre": "Super Psychic Policeman Chojo",
       "titreJp": "Choujun! Choujou-senpai",
       "ep": 12,
-      "ago": "10d",
+      "ago": "11d",
       "img": "h139a",
       "ahId": "zgr43"
     },
@@ -412,7 +428,7 @@
       "titre": "The Cold Sato-san is Only Sweet to Me",
       "titreJp": "Shio Taiou no Sato-san ga Ore ni dake Amai",
       "ep": 12,
-      "ago": "10d",
+      "ago": "11d",
       "img": "bxwjz",
       "ahId": "inver"
     },
@@ -420,7 +436,7 @@
       "titre": "Nia Liston: The Merciless Maiden",
       "titreJp": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
       "ep": 12,
-      "ago": "10d",
+      "ago": "11d",
       "img": "bp9jr",
       "ahId": "5um3o"
     },
@@ -436,7 +452,7 @@
       "titre": "So What's Wrong with Getting Reborn as a Goblin?",
       "titreJp": "Tensei Goblin Dakedo Shitsumon Aru?",
       "ep": 12,
-      "ago": "11d",
+      "ago": "12d",
       "img": "tj4k5",
       "ahId": "b61c3"
     },
@@ -444,7 +460,7 @@
       "titre": "Magical Sisters Lulutto Lilly: Part II",
       "titreJp": "Mahou no Shimai Lulutto Lilly: Part II",
       "ep": 12,
-      "ago": "11d",
+      "ago": "12d",
       "img": "ff4ox",
       "ahId": "1klqo"
     },
@@ -452,7 +468,7 @@
       "titre": "Hi, I'm a Witch, and My Crush Wants Me to Make a Love Potion",
       "titreJp": "Doumo, Suki na Hito ni Horegusuri wo Iraisareta Majo desu.",
       "ep": 12,
-      "ago": "11d",
+      "ago": "12d",
       "img": "s3978",
       "ahId": "wdmtv"
     },
@@ -492,7 +508,7 @@
       "titre": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
       "titreJp": "Yowaki MAX Reijou nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
       "ep": 12,
-      "ago": "12d",
+      "ago": "13d",
       "img": "q2sw8",
       "ahId": "c2c8d"
     },
@@ -500,7 +516,7 @@
       "titre": "Aoashi Season 2",
       "titreJp": "",
       "ep": 12,
-      "ago": "12d",
+      "ago": "13d",
       "img": "ph45t",
       "ahId": "zgjwm"
     },
@@ -551,25 +567,9 @@
       "ago": "13d",
       "img": "x1xv9",
       "ahId": "gve9a"
-    },
-    {
-      "titre": "Vertex Force",
-      "titreJp": "",
-      "ep": 12,
-      "ago": "13d",
-      "img": "jvyhy",
-      "ahId": "og3o4"
-    },
-    {
-      "titre": "Romelia War Chronicle",
-      "titreJp": "Romelia Senki: Hakushaku Reijou, Maou wo Taoshita Ato mo Jinrui Yabasou dakara Guntai Soshikisuru",
-      "ep": 12,
-      "ago": "13d",
-      "img": "ucpu2",
-      "ahId": "5u4aa"
     }
   ],
-  "updatedAt": "2027-01-02T07:27:42.574Z",
+  "updatedAt": "2027-01-02T15:01:11.673Z",
   "source": "github-actions",
   "count": 71
 }
