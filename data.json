@@ -4,7 +4,7 @@
       "titre": "Welsh & Shedar",
       "titreJp": "Aoki Denshou Welsh &amp; Shedar",
       "ep": 10,
-      "ago": "4h",
+      "ago": "11h",
       "img": "zf9ws",
       "ahId": "azod8"
     },
@@ -12,7 +12,7 @@
       "titre": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
       "titreJp": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
       "ep": 1,
-      "ago": "5h",
+      "ago": "12h",
       "img": "cosvj",
       "ahId": "rxvdo"
     },
@@ -20,7 +20,7 @@
       "titre": "Shin Oishinbo",
       "titreJp": "Oishinbo (New)",
       "ep": 1,
-      "ago": "6h",
+      "ago": "13h",
       "img": "wd6c7",
       "ahId": "gl5qb"
     },
@@ -28,7 +28,7 @@
       "titre": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
       "titreJp": "Odebu Akujo ni Tenseishitara, nazeka Last Boss Ouji-sama ni Shuuchakusareteimasu",
       "ep": 1,
-      "ago": "9h",
+      "ago": "16h",
       "img": "n36fo",
       "ahId": "b2exl"
     },
@@ -36,7 +36,7 @@
       "titre": "Demons' Crest",
       "titreJp": "",
       "ep": 10,
-      "ago": "12h",
+      "ago": "19h",
       "img": "74mxx",
       "ahId": "949d8"
     },
@@ -60,7 +60,7 @@
       "titre": "Star Gate",
       "titreJp": "Xing Men",
       "ep": 2,
-      "ago": "1d",
+      "ago": "2d",
       "img": "do4nk",
       "ahId": "kllrg"
     },
@@ -569,7 +569,7 @@
       "ahId": "5u4aa"
     }
   ],
-  "updatedAt": "2027-01-02T00:26:02.777Z",
+  "updatedAt": "2027-01-02T07:27:42.574Z",
   "source": "github-actions",
   "count": 71
 }
